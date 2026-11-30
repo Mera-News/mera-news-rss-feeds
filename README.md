@@ -4620,6 +4620,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Jamaica
 
+- ✅ [Jamaica Homes News](https://news.jamaica-homes.com) Real Estate - [Feed](https://news.jamaica-homes.com/feed/) - English
 - ✅ [Jamaica Gleaner](http://jamaica-gleaner.com/) - [Feed](http://jamaica-gleaner.com/feed/rss.xml) - English
 - ✅ [The Jamaica Star](http://jamaica-star.com/) - [Feed](http://jamaica-star.com/feed/news.xml) - English
 - ❌ [Jamaica Observer](https://www.jamaicaobserver.com) News - [Feed](https://www.jamaicaobserver.com/?feed=rss2)

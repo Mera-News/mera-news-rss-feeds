@@ -69457,6 +69457,24 @@
   ],
   "JAM": [
     {
+      "publication_name": "Jamaica Homes News",
+      "publication_website_uri": "https://news.jamaica-homes.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://news.jamaica-homes.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Real Estate",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "publication_name": "Jamaica Gleaner",
       "publication_website_uri": "http://jamaica-gleaner.com/",
       "publication_rss_feed_uris": [
