@@ -6976,6 +6976,8 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Saudi Arabia
 
+- ✅ [Abniya (أبنية)](https://modularsa.com) Construction and Real Estate - [Feed](https://modularsa.com/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/feed) - Arabic
+- ✅ [Sollywood (سوليوود)](https://sollywood.com.sa) Entertainment - [Feed](https://sollywood.com.sa/feed/) - Arabic
 - ✅ [Asharq Al-Awsat](https://aawsat.com) News - [Feed](https://aawsat.com/feed) - Arabic
 - ✅ [Asharq Al-Awsat](https://aawsat.com) News - [Feed](https://english.aawsat.com/feed) - Arabic
 - ✅ [Ajel](https://ajel.sa) News - [Feed](https://ajel.sa/rss.xml) - Arabic
@@ -7661,6 +7663,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Sudan
 
+- ✅ [Al Safwa (الصّفوة)](https://elsfwah.com) Sports - [Feed](https://elsfwah.com/feed/) - Arabic
 - ✅ [Sudan Tribune (سودان تربيون)](https://sudantribune.net) News - [Feed](https://sudantribune.net/feed) - Arabic
 - ✅ [Dabanga Radio TV Online](https://www.dabangasudan.org) News - [Feed](https://www.dabangasudan.org/en/feed) - English
 - ✅ [Dabanga Radio TV Online](https://www.dabangasudan.org) News - [Feed](https://www.dabangasudan.org/ar/feed) - Arabic
@@ -11034,6 +11037,9 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Global
 
+- ✅ [City Press Release](https://citypressrelease.com) Press Releases - [Feed](https://citypressrelease.com/feeds/newsroom.xml) - English
+- ✅ [AI Arabic (AI بالعربي)](https://aiarabic.com) Technology - [Feed](https://aiarabic.com/feed) - Arabic
+- ✅ [MA Hotels (إم إيه هوتيلز)](https://mahotels.net) Hospitality - [Feed](https://mahotels.net/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d9%88%d9%85%d9%84%d9%81%d8%a7%d8%aa/feed) - Arabic
 - ✅ [White Space Crypto](https://www.whitespacecrypto.com/newsroom) Crypto - [Feed](https://www.whitespacecrypto.com/newsroom/feed.xml) - English
 - ✅ [Edition Business](https://www.edition.business/es) Business - [Feed](https://www.edition.business/es/rss.xml) - Spanish
 - ✅ [IPL.com](https://www.ipl.com/) Cricket - [Feed](https://www.ipl.com/rss) - English

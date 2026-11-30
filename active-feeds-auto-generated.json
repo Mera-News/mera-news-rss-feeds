@@ -105130,6 +105130,42 @@
   ],
   "SAU": [
     {
+      "publication_name": "Abniya (أبنية)",
+      "publication_website_uri": "https://modularsa.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://modularsa.com/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/feed",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Construction and Real Estate",
+          "language_code": "ar",
+          "language_name": "Arabic"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
+      "publication_name": "Sollywood (سوليوود)",
+      "publication_website_uri": "https://sollywood.com.sa",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://sollywood.com.sa/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Entertainment",
+          "language_code": "ar",
+          "language_name": "Arabic"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "entertainment"
+      ]
+    },
+    {
       "publication_name": "Asharq Al-Awsat",
       "publication_website_uri": "https://aawsat.com",
       "publication_rss_feed_uris": [
@@ -115716,6 +115752,24 @@
     }
   ],
   "SDN": [
+    {
+      "publication_name": "Al Safwa (الصّفوة)",
+      "publication_website_uri": "https://elsfwah.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://elsfwah.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Sports",
+          "language_code": "ar",
+          "language_name": "Arabic"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "publication_name": "Sudan Tribune (سودان تربيون)",
       "publication_website_uri": "https://sudantribune.net",
@@ -171055,6 +171109,61 @@
     }
   ],
   "GLOBAL": [
+    {
+      "publication_name": "City Press Release",
+      "publication_website_uri": "https://citypressrelease.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://citypressrelease.com/feeds/newsroom.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Press Releases",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "wire_agency",
+      "categories": [
+        "business"
+      ]
+    },
+    {
+      "publication_name": "AI Arabic (AI بالعربي)",
+      "publication_website_uri": "https://aiarabic.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://aiarabic.com/feed",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Technology",
+          "language_code": "ar",
+          "language_name": "Arabic"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "science_tech"
+      ]
+    },
+    {
+      "publication_name": "MA Hotels (إم إيه هوتيلز)",
+      "publication_website_uri": "https://mahotels.net",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://mahotels.net/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d9%88%d9%85%d9%84%d9%81%d8%a7%d8%aa/feed",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Hospitality",
+          "language_code": "ar",
+          "language_name": "Arabic"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
     {
       "publication_name": "White Space Crypto",
       "publication_website_uri": "https://www.whitespacecrypto.com/newsroom",
