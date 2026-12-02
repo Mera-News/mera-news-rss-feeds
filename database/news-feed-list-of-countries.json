@@ -67172,6 +67172,48 @@
   ],
   "ITA": [
     {
+      "publication_name": "AziendaBanca",
+      "publication_website_uri": "https://www.aziendabanca.it/",
+      "category": "Business",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.aziendabanca.it/feedrss/notizie",
+          "gated": false,
+          "category": "Business"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
+      "publication_name": "Energia & Mercato",
+      "publication_website_uri": "https://www.energiamercato.it/",
+      "category": "Business",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.energiamercato.it/feedrss/em-02",
+          "gated": false,
+          "category": "Business"
+        },
+        {
+          "uri": "https://www.energiamercato.it/feedrss/em-newsletter-legal",
+          "gated": false,
+          "category": "Business"
+        },
+        {
+          "uri": "https://www.energiamercato.it/feedrss/em-installatori",
+          "gated": false,
+          "category": "Business"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "publication_name": "TGFlash24",
       "publication_website_uri": "https://www.tgflash24.it/",
       "category": "General News",

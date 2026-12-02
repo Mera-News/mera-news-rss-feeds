@@ -4506,6 +4506,10 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Italy
 
+- ✅ [AziendaBanca](https://www.aziendabanca.it/) Business - [Feed](https://www.aziendabanca.it/feedrss/notizie) - Italian
+- ✅ [Energia & Mercato](https://www.energiamercato.it/) Business - [Feed](https://www.energiamercato.it/feedrss/em-02) - Italian
+- ✅ [Energia & Mercato](https://www.energiamercato.it/) Business - [Feed](https://www.energiamercato.it/feedrss/em-newsletter-legal) - Italian
+- ✅ [Energia & Mercato](https://www.energiamercato.it/) Business - [Feed](https://www.energiamercato.it/feedrss/em-installatori) - Italian
 - ✅ [TGFlash24](https://www.tgflash24.it/) General News - [Feed](https://www.tgflash24.it/feed/) - Italian
 - ✅ [La Repubblica](http://repubblica.it/) - [Feed](http://www.repubblica.it/rss/homepage/rss2.0.xml) - Italian
 - ✅ [ANSA.it](http://ansa.it/) - [Feed](http://www.ansa.it/english/english_rss.xml) - Italian
