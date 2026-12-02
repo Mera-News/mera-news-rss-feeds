@@ -52322,6 +52322,22 @@
   ],
   "GLOBAL": [
     {
+      "publication_name": "Nimda Pulse",
+      "publication_website_uri": "https://nimda.in/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://nimda.in/feed/",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "City Press Release",
       "publication_website_uri": "https://citypressrelease.com",
       "category": "Press Releases",

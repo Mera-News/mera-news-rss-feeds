@@ -11038,6 +11038,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Global
 
+- ✅ [Nimda Pulse](https://nimda.in/) General News - [Feed](https://nimda.in/feed/) - English
 - ✅ [City Press Release](https://citypressrelease.com) Press Releases - [Feed](https://citypressrelease.com/feeds/newsroom.xml) - English
 - ✅ [AI Arabic (AI بالعربي)](https://aiarabic.com) Technology - [Feed](https://aiarabic.com/feed) - Arabic
 - ✅ [MA Hotels (إم إيه هوتيلز)](https://mahotels.net) Hospitality - [Feed](https://mahotels.net/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d9%88%d9%85%d9%84%d9%81%d8%a7%d8%aa/feed) - Arabic

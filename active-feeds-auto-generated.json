@@ -171128,6 +171128,24 @@
   ],
   "GLOBAL": [
     {
+      "publication_name": "Nimda Pulse",
+      "publication_website_uri": "https://nimda.in/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://nimda.in/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "City Press Release",
       "publication_website_uri": "https://citypressrelease.com",
       "publication_rss_feed_uris": [
