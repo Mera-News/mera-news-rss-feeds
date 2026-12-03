@@ -91486,6 +91486,19 @@
           "category": "News"
         }
       ]
+    },
+    {
+      "publication_name": "NextUp News",
+      "publication_website_uri": "https://www.nextupnews.pk",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.nextupnews.pk/feeds/posts/default"
+        }
+      ],
+      "publication_type": "newspaper",
+      "categories": [
+        "general_news"
+      ]
     }
   ],
   "PAN": [
