@@ -111620,6 +111620,43 @@
   ],
   "ESP": [
     {
+      "publication_name": "DCT NEWS",
+      "publication_website_uri": "https://www.quickplatesclub.com/dct-news.html",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.quickplatesclub.com/feeds/dct-news.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "News",
+          "language_code": "es",
+          "language_name": "Spanish"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news",
+        "sports"
+      ]
+    },
+    {
+      "publication_name": "Wait, Is That Real?",
+      "publication_website_uri": "https://www.quickplatesclub.com/wait-is-that-real.html",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.quickplatesclub.com/wait-is-that-real/descubrimientos/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Science",
+          "language_code": "es",
+          "language_name": "Spanish"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "science_tech"
+      ]
+    },
+    {
       "publication_name": "10 Minutos para Hoteleros",
       "publication_website_uri": "https://es.10minhotel.com",
       "publication_rss_feed_uris": [

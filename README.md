@@ -7410,6 +7410,8 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Spain
 
+- ✅ [DCT NEWS](https://www.quickplatesclub.com/dct-news.html) News - [Feed](https://www.quickplatesclub.com/feeds/dct-news.xml) - Spanish
+- ✅ [Wait, Is That Real?](https://www.quickplatesclub.com/wait-is-that-real.html) Science - [Feed](https://www.quickplatesclub.com/wait-is-that-real/descubrimientos/rss.xml) - Spanish
 - ✅ [10 Minutos para Hoteleros](https://es.10minhotel.com) Hospitality - [Feed](https://es.10minhotel.com/feed/) - Spanish
 - ✅ [Weblimpieza](https://weblimpieza.com/) Professional Cleaning - [Feed](https://weblimpieza.com/feed/) - Spanish
 - ✅ [AutosOcasion](https://www.autosocasion.com/) Motor - [Feed](https://www.autosocasion.com/rss.xml) - Spanish
