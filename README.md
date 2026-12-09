@@ -4509,6 +4509,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Italy
 
+- ✅ [La Tua Dieta Personalizzata](https://www.latuadietapersonalizzata.it) Food - [Feed](https://www.latuadietapersonalizzata.it/feed/) - Italian
 - ✅ [10 Minuti per Hospitality](https://it.10minhotel.com) Hospitality - [Feed](https://it.10minhotel.com/feed/) - Italian
 - ✅ [DonnaUp!](https://donnaup.it) Entertainment - [Feed](https://donnaup.it/feed/) - Italian
 - ✅ [AziendaBanca](https://www.aziendabanca.it/) Business - [Feed](https://www.aziendabanca.it/feedrss/notizie) - Italian

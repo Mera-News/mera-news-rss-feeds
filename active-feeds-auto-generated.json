@@ -67595,6 +67595,25 @@
   ],
   "ITA": [
     {
+      "publication_name": "La Tua Dieta Personalizzata",
+      "publication_website_uri": "https://www.latuadietapersonalizzata.it",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.latuadietapersonalizzata.it/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Food",
+          "language_code": "it",
+          "language_name": "Italian"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "food",
+        "health"
+      ]
+    },
+    {
       "publication_name": "10 Minuti per Hospitality",
       "publication_website_uri": "https://it.10minhotel.com",
       "publication_rss_feed_uris": [

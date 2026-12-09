@@ -67256,6 +67256,23 @@
   ],
   "ITA": [
     {
+      "publication_name": "La Tua Dieta Personalizzata",
+      "publication_website_uri": "https://www.latuadietapersonalizzata.it",
+      "category": "Food",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.latuadietapersonalizzata.it/feed/",
+          "gated": false,
+          "category": "Food"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "food",
+        "health"
+      ]
+    },
+    {
       "publication_name": "10 Minuti per Hospitality",
       "publication_website_uri": "https://it.10minhotel.com",
       "category": "Hospitality",
