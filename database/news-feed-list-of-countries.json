@@ -34902,6 +34902,23 @@
   ],
   "DEU": [
     {
+      "publication_name": "Stimme der Geringsten",
+      "publication_website_uri": "https://stimme-der-geringsten.de",
+      "category": "Health",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://stimme-der-geringsten.de/rss.xml",
+          "gated": false,
+          "category": "Health"
+        }
+      ],
+      "publication_type": "magazine",
+      "categories": [
+        "health",
+        "news_politics"
+      ]
+    },
+    {
       "publication_name": "DIE WELT",
       "publication_website_uri": "http://welt.de/",
       "publication_rss_feed_uris": [
@@ -39221,6 +39238,22 @@
   ],
   "EGY": [
     {
+      "publication_name": "El Asema Alaan (العاصمة الآن)",
+      "publication_website_uri": "https://elasemaalaan.com",
+      "category": "News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://elasemaalaan.com/rss.xml",
+          "gated": false,
+          "category": "News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "Shorouk",
       "publication_website_uri": "http://www.shorouknews.com/",
       "publication_rss_feed_uris": [
@@ -39789,6 +39822,23 @@
     }
   ],
   "ESP": [
+    {
+      "publication_name": "10 Minutos para Hoteleros",
+      "publication_website_uri": "https://es.10minhotel.com",
+      "category": "Hospitality",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://es.10minhotel.com/feed/",
+          "gated": false,
+          "category": "Hospitality"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
     {
       "publication_name": "Weblimpieza",
       "publication_website_uri": "https://weblimpieza.com/",
@@ -45691,6 +45741,23 @@
     }
   ],
   "FRA": [
+    {
+      "publication_name": "Le 10 Minutes Hôtelier",
+      "publication_website_uri": "https://10minhotel.com",
+      "category": "Hospitality",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://10minhotel.com/feed/",
+          "gated": false,
+          "category": "Hospitality"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
     {
       "publication_name": "La Gazette Crypto",
       "publication_website_uri": "https://lagazettecrypto.fr/",
@@ -52321,6 +52388,23 @@
     }
   ],
   "GLOBAL": [
+    {
+      "publication_name": "10 Minutes News for Hoteliers",
+      "publication_website_uri": "https://en.10minhotel.com",
+      "category": "Hospitality",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://en.10minhotel.com/feed/",
+          "gated": false,
+          "category": "Hospitality"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
     {
       "publication_name": "Nimda Pulse",
       "publication_website_uri": "https://nimda.in/",
@@ -67171,6 +67255,40 @@
     }
   ],
   "ITA": [
+    {
+      "publication_name": "10 Minuti per Hospitality",
+      "publication_website_uri": "https://it.10minhotel.com",
+      "category": "Hospitality",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://it.10minhotel.com/feed/",
+          "gated": false,
+          "category": "Hospitality"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
+    {
+      "publication_name": "DonnaUp!",
+      "publication_website_uri": "https://donnaup.it",
+      "category": "Entertainment",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://donnaup.it/feed/",
+          "gated": false,
+          "category": "Entertainment"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "entertainment",
+        "lifestyle"
+      ]
+    },
     {
       "publication_name": "AziendaBanca",
       "publication_website_uri": "https://www.aziendabanca.it/",

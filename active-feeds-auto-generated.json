@@ -43298,6 +43298,24 @@
   ],
   "EGY": [
     {
+      "publication_name": "El Asema Alaan (العاصمة الآن)",
+      "publication_website_uri": "https://elasemaalaan.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://elasemaalaan.com/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "News",
+          "language_code": "ar",
+          "language_name": "Arabic"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "Shorouk",
       "publication_website_uri": "http://www.shorouknews.com/",
       "publication_rss_feed_uris": [
@@ -47350,6 +47368,25 @@
   ],
   "FRA": [
     {
+      "publication_name": "Le 10 Minutes Hôtelier",
+      "publication_website_uri": "https://10minhotel.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://10minhotel.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Hospitality",
+          "language_code": "fr",
+          "language_name": "French"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
+    {
       "publication_name": "La Gazette Crypto",
       "publication_website_uri": "https://lagazettecrypto.fr/",
       "publication_rss_feed_uris": [
@@ -49647,6 +49684,25 @@
     }
   ],
   "DEU": [
+    {
+      "publication_name": "Stimme der Geringsten",
+      "publication_website_uri": "https://stimme-der-geringsten.de",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://stimme-der-geringsten.de/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Health",
+          "language_code": "de",
+          "language_name": "German"
+        }
+      ],
+      "publication_type": "magazine",
+      "categories": [
+        "health",
+        "news_politics"
+      ]
+    },
     {
       "publication_name": "DIE WELT",
       "publication_website_uri": "http://welt.de/",
@@ -67538,6 +67594,44 @@
     }
   ],
   "ITA": [
+    {
+      "publication_name": "10 Minuti per Hospitality",
+      "publication_website_uri": "https://it.10minhotel.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://it.10minhotel.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Hospitality",
+          "language_code": "it",
+          "language_name": "Italian"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
+    {
+      "publication_name": "DonnaUp!",
+      "publication_website_uri": "https://donnaup.it",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://donnaup.it/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Entertainment",
+          "language_code": "it",
+          "language_name": "Italian"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "entertainment",
+        "lifestyle"
+      ]
+    },
     {
       "publication_name": "AziendaBanca",
       "publication_website_uri": "https://www.aziendabanca.it/",
@@ -111506,6 +111600,25 @@
     }
   ],
   "ESP": [
+    {
+      "publication_name": "10 Minutos para Hoteleros",
+      "publication_website_uri": "https://es.10minhotel.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://es.10minhotel.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Hospitality",
+          "language_code": "es",
+          "language_name": "Spanish"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
     {
       "publication_name": "Weblimpieza",
       "publication_website_uri": "https://weblimpieza.com/",
@@ -171179,6 +171292,25 @@
     }
   ],
   "GLOBAL": [
+    {
+      "publication_name": "10 Minutes News for Hoteliers",
+      "publication_website_uri": "https://en.10minhotel.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://en.10minhotel.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Hospitality",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business",
+        "travel"
+      ]
+    },
     {
       "publication_name": "Nimda Pulse",
       "publication_website_uri": "https://nimda.in/",

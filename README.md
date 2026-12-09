@@ -2919,6 +2919,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Egypt
 
+- ✅ [El Asema Alaan (العاصمة الآن)](https://elasemaalaan.com) News - [Feed](https://elasemaalaan.com/rss.xml) - Arabic
 - ✅ [Shorouk](http://www.shorouknews.com/) - [Feed](http://www.shorouknews.com/columns/rss/) - Arabic
 - ✅ [Al-Masry Al-Youm](https://www.almasryalyoum.com/) News - [Feed](https://www.almasryalyoum.com/rss/rssfeeds) - Arabic
 - ✅ [Egypt Independent](https://egyptindependent.com/) News - [Feed](https://egyptindependent.com/feed/) - English
@@ -3185,6 +3186,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## France
 
+- ✅ [Le 10 Minutes Hôtelier](https://10minhotel.com) Hospitality - [Feed](https://10minhotel.com/feed/) - French
 - ✅ [La Gazette Crypto](https://lagazettecrypto.fr/) Crypto - [Feed](https://lagazettecrypto.fr/feed/) - French
 - ✅ [La Gazette IA](https://lagazetteia.fr/) Artificial Intelligence - [Feed](https://lagazetteia.fr/feed/) - French
 - ✅ [France 24](https://www.france24.com/fr) - [Feed](https://www.france24.com/fr/rss) - French
@@ -3335,6 +3337,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Germany
 
+- ✅ [Stimme der Geringsten](https://stimme-der-geringsten.de) Health - [Feed](https://stimme-der-geringsten.de/rss.xml) - German
 - ✅ [DIE WELT](http://welt.de/) - [Feed](http://www.welt.de/?service=Rss) - German
 - ✅ [Sueddeutsche.de](http://sueddeutsche.de/) - [Feed](http://rss.sueddeutsche.de/rss/Wirtschaft) - German
 - ✅ [STERN](http://stern.de/) - [Feed](http://www.stern.de/feed/standard/all/) - German
@@ -4506,6 +4509,8 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Italy
 
+- ✅ [10 Minuti per Hospitality](https://it.10minhotel.com) Hospitality - [Feed](https://it.10minhotel.com/feed/) - Italian
+- ✅ [DonnaUp!](https://donnaup.it) Entertainment - [Feed](https://donnaup.it/feed/) - Italian
 - ✅ [AziendaBanca](https://www.aziendabanca.it/) Business - [Feed](https://www.aziendabanca.it/feedrss/notizie) - Italian
 - ✅ [Energia & Mercato](https://www.energiamercato.it/) Business - [Feed](https://www.energiamercato.it/feedrss/em-02) - Italian
 - ✅ [Energia & Mercato](https://www.energiamercato.it/) Business - [Feed](https://www.energiamercato.it/feedrss/em-newsletter-legal) - Italian
@@ -7404,6 +7409,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Spain
 
+- ✅ [10 Minutos para Hoteleros](https://es.10minhotel.com) Hospitality - [Feed](https://es.10minhotel.com/feed/) - Spanish
 - ✅ [Weblimpieza](https://weblimpieza.com/) Professional Cleaning - [Feed](https://weblimpieza.com/feed/) - Spanish
 - ✅ [AutosOcasion](https://www.autosocasion.com/) Motor - [Feed](https://www.autosocasion.com/rss.xml) - Spanish
 - ✅ [EL PAIS](https://elpais.com/) - [Feed](https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada) - Spanish
@@ -11042,6 +11048,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Global
 
+- ✅ [10 Minutes News for Hoteliers](https://en.10minhotel.com) Hospitality - [Feed](https://en.10minhotel.com/feed/) - English
 - ✅ [Nimda Pulse](https://nimda.in/) General News - [Feed](https://nimda.in/feed/) - English
 - ✅ [City Press Release](https://citypressrelease.com) Press Releases - [Feed](https://citypressrelease.com/feeds/newsroom.xml) - English
 - ✅ [AI Arabic (AI بالعربي)](https://aiarabic.com) Technology - [Feed](https://aiarabic.com/feed) - Arabic
