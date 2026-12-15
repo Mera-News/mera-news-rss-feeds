@@ -2919,6 +2919,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Egypt
 
+- ✅ [مساحة خبر](https://masahatkhabar.com/) General News - [Feed](https://masahatkhabar.com/feed/) - Arabic
 - ✅ [El Asema Alaan (العاصمة الآن)](https://elasemaalaan.com) News - [Feed](https://elasemaalaan.com/rss.xml) - Arabic
 - ✅ [Shorouk](http://www.shorouknews.com/) - [Feed](http://www.shorouknews.com/columns/rss/) - Arabic
 - ✅ [Al-Masry Al-Youm](https://www.almasryalyoum.com/) News - [Feed](https://www.almasryalyoum.com/rss/rssfeeds) - Arabic
@@ -3546,6 +3547,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Greece
 
+- ✅ [Mosaiko24](https://www.mosaiko24.gr/) General News - [Feed](https://www.mosaiko24.gr/feeds/posts/default?alt=rss) - Greek
 - ✅ [in.gr](http://in.gr/) - [Feed](http://rss.in.gr/Netvolution.Site.Engine.PageHandler.axd?rid=2&pid=250&la=1&si=1) - Greek
 - ✅ [Newsbomb.gr](http://newsbomb.gr/) - [Feed](http://feeds.feedburner.com/newsbombgr) - Greek
 - ✅ [NewsIt.gr](http://newsit.gr/) - [Feed](http://www.newsit.gr/rss/artrss.php) - Greek
@@ -3908,6 +3910,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## India
 
+- ✅ [Chaitanya Jwala](https://chaitanyajwala.com/) General News - [Feed](https://chaitanyajwala.com/rss.xml) - Telugu
 - ✅ [NewX](https://newx.in) General News - [Feed](https://newx.in/en/feed) - English
 - ✅ [Hosa Suddi](https://hosasuddi.in/) News (Kannada) - [Feed](https://hosasuddi.in/feed/) - Kannada
 - ✅ [Times of India](http://timesofindia.indiatimes.com/) Mumbai - [Feed](http://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms) - English
@@ -7326,6 +7329,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## South Korea
 
+- ✅ [K Trendy News](https://www.k-trendynews.com/) Culture News - [Feed](https://www.k-trendynews.com/rss/allArticle.xml) - Korean
 - ✅ [DongA.com](http://donga.com/) - [Feed](http://rss.donga.com/sports.xml) - Korean
 - ✅ [The Dong-A Ilbo](https://www.donga.com) News - [Feed](https://rss.donga.com/total.xml) - Korean
 - ✅ [Chosun Ilbo](https://www.chosun.com) News - [Feed](https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml) - Korean
@@ -8115,6 +8119,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Türkiye
 
+- ✅ [Kent Ağrı](https://kentagri.com.tr/) Regional News - [Feed](https://kentagri.com.tr/rss.xml) - Turkish
 - ✅ [Vatan](http://gazetevatan.com/) - [Feed](http://www.gazetevatan.com/rss/gundem.xml) - Turkish
 - ✅ [Sabah](http://sabah.com.tr/) - [Feed](http://www.sabah.com.tr/rss/anasayfa.xml) - Turkish
 - ✅ [mynet haber](http://www.mynet.com/haber/) - [Feed](http://www.mynet.com/haber/rss/sondakika) - Turkish
@@ -8625,6 +8630,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## United States of America
 
+- ✅ [The Boston Report](https://thebostonreport.com/) Regional News: Massachusetts - [Feed](https://thebostonreport.com/feed/) - English
 - ✅ [HeadlinesXtra](https://headlinesxtra.com/) General News - [Feed](https://headlinesxtra.com/feed/) - English
 - ✅ [The Free Financial Advisor](https://www.thefreefinancialadvisor.com/) Personal Finance - [Feed](https://www.thefreefinancialadvisor.com/feed/) - English
 - ✅ [Everybody Loves Your Money](https://www.everybodylovesyourmoney.com/) Personal Finance - [Feed](https://www.everybodylovesyourmoney.com/feed) - English
@@ -11051,6 +11057,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Global
 
+- ✅ [The Apex Index](https://the-apexindex.com/) Business - [Feed](https://the-apexindex.com/rss.xml) - English
 - ✅ [10 Minutes News for Hoteliers](https://en.10minhotel.com) Hospitality - [Feed](https://en.10minhotel.com/feed/) - English
 - ✅ [Nimda Pulse](https://nimda.in/) General News - [Feed](https://nimda.in/feed/) - English
 - ✅ [City Press Release](https://citypressrelease.com) Press Releases - [Feed](https://citypressrelease.com/feeds/newsroom.xml) - English

@@ -39238,6 +39238,22 @@
   ],
   "EGY": [
     {
+      "publication_name": "مساحة خبر",
+      "publication_website_uri": "https://masahatkhabar.com/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://masahatkhabar.com/feed/",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "El Asema Alaan (العاصمة الآن)",
       "publication_website_uri": "https://elasemaalaan.com",
       "category": "News",
@@ -52422,6 +52438,22 @@
   ],
   "GLOBAL": [
     {
+      "publication_name": "The Apex Index",
+      "publication_website_uri": "https://the-apexindex.com/",
+      "category": "Business",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://the-apexindex.com/rss.xml",
+          "gated": false,
+          "category": "Business"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "publication_name": "10 Minutes News for Hoteliers",
       "publication_website_uri": "https://en.10minhotel.com",
       "category": "Hospitality",
@@ -54900,6 +54932,22 @@
     }
   ],
   "GRC": [
+    {
+      "publication_name": "Mosaiko24",
+      "publication_website_uri": "https://www.mosaiko24.gr/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.mosaiko24.gr/feeds/posts/default?alt=rss",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
     {
       "publication_name": "in.gr",
       "publication_website_uri": "http://in.gr/",
@@ -60125,6 +60173,23 @@
     }
   ],
   "IND": [
+    {
+      "publication_name": "Chaitanya Jwala",
+      "publication_website_uri": "https://chaitanyajwala.com/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://chaitanyajwala.com/rss.xml",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news",
+        "regional_news"
+      ]
+    },
     {
       "publication_name": "NewX",
       "publication_website_uri": "https://newx.in",
@@ -72634,6 +72699,23 @@
     }
   ],
   "KOR": [
+    {
+      "publication_name": "K Trendy News",
+      "publication_website_uri": "https://www.k-trendynews.com/",
+      "category": "Culture News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.k-trendynews.com/rss/allArticle.xml",
+          "gated": false,
+          "category": "Culture News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "culture_arts",
+        "general_news"
+      ]
+    },
     {
       "publication_name": "DongA.com",
       "publication_website_uri": "http://donga.com/",
@@ -106632,6 +106714,22 @@
   ],
   "TUR": [
     {
+      "publication_name": "Kent Ağrı",
+      "publication_website_uri": "https://kentagri.com.tr/",
+      "category": "Regional News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://kentagri.com.tr/rss.xml",
+          "gated": false,
+          "category": "Regional News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
+    {
       "publication_name": "Vatan",
       "publication_website_uri": "http://gazetevatan.com/",
       "publication_rss_feed_uris": [
@@ -109652,6 +109750,23 @@
     }
   ],
   "USA": [
+    {
+      "publication_name": "The Boston Report",
+      "publication_website_uri": "https://thebostonreport.com/",
+      "category": "Regional News: Massachusetts",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://thebostonreport.com/feed/",
+          "gated": false,
+          "category": "Regional News: Massachusetts"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news",
+        "general_news"
+      ]
+    },
     {
       "publication_name": "HeadlinesXtra",
       "publication_website_uri": "https://headlinesxtra.com/",

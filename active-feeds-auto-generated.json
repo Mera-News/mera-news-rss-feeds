@@ -43298,6 +43298,24 @@
   ],
   "EGY": [
     {
+      "publication_name": "مساحة خبر",
+      "publication_website_uri": "https://masahatkhabar.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://masahatkhabar.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "ar",
+          "language_name": "Arabic"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "El Asema Alaan (العاصمة الآن)",
       "publication_website_uri": "https://elasemaalaan.com",
       "publication_rss_feed_uris": [
@@ -52983,6 +53001,24 @@
   ],
   "GRC": [
     {
+      "publication_name": "Mosaiko24",
+      "publication_website_uri": "https://www.mosaiko24.gr/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.mosaiko24.gr/feeds/posts/default?alt=rss",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "el",
+          "language_name": "Greek"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "in.gr",
       "publication_website_uri": "http://in.gr/",
       "publication_rss_feed_uris": [
@@ -58295,6 +58331,25 @@
     }
   ],
   "IND": [
+    {
+      "publication_name": "Chaitanya Jwala",
+      "publication_website_uri": "https://chaitanyajwala.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://chaitanyajwala.com/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "te",
+          "language_name": "Telugu"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news",
+        "regional_news"
+      ]
+    },
     {
       "publication_name": "NewX",
       "publication_website_uri": "https://newx.in",
@@ -110481,6 +110536,25 @@
   ],
   "KOR": [
     {
+      "publication_name": "K Trendy News",
+      "publication_website_uri": "https://www.k-trendynews.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.k-trendynews.com/rss/allArticle.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Culture News",
+          "language_code": "ko",
+          "language_name": "Korean"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "culture_arts",
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "DongA.com",
       "publication_website_uri": "http://donga.com/",
       "publication_rss_feed_uris": [
@@ -122746,6 +122820,24 @@
   ],
   "TUR": [
     {
+      "publication_name": "Kent Ağrı",
+      "publication_website_uri": "https://kentagri.com.tr/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://kentagri.com.tr/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Regional News",
+          "language_code": "tr",
+          "language_name": "Turkish"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
+    {
       "publication_name": "Vatan",
       "publication_website_uri": "http://gazetevatan.com/",
       "publication_rss_feed_uris": [
@@ -131072,6 +131164,25 @@
     }
   ],
   "USA": [
+    {
+      "publication_name": "The Boston Report",
+      "publication_website_uri": "https://thebostonreport.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://thebostonreport.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Regional News: Massachusetts",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news",
+        "general_news"
+      ]
+    },
     {
       "publication_name": "HeadlinesXtra",
       "publication_website_uri": "https://headlinesxtra.com/",
@@ -171348,6 +171459,24 @@
     }
   ],
   "GLOBAL": [
+    {
+      "publication_name": "The Apex Index",
+      "publication_website_uri": "https://the-apexindex.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://the-apexindex.com/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Business",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
     {
       "publication_name": "10 Minutes News for Hoteliers",
       "publication_website_uri": "https://en.10minhotel.com",
