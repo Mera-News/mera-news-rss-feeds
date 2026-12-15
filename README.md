@@ -2808,6 +2808,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Denmark
 
+- ✅ [Vidensbank Universet](https://vidensbankuniverset.dk/) Science & History - [Feed](https://vidensbankuniverset.dk/feed/) - Danish
 - ✅ [Borsen](http://borsen.dk/) - [Feed](http://borsen.dk/rss/) - Danish
 - ✅ [DR (Danmarks Radio)](https://www.dr.dk) News - [Feed](https://www.dr.dk/nyheder/service/feeds/allenyheder) - Danish
 - ✅ [DR (Danmarks Radio)](https://www.dr.dk) News - [Feed](https://www.dr.dk/nyheder/service/feeds/indland) - Danish
@@ -3338,6 +3339,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Germany
 
+- ✅ [Intelligent Eating](https://intelligenteating.de/) Food - [Feed](https://intelligenteating.de/rezepte/feed.xml) - German
 - ✅ [Stimme der Geringsten](https://stimme-der-geringsten.de) Health - [Feed](https://stimme-der-geringsten.de/rss.xml) - German
 - ✅ [DIE WELT](http://welt.de/) - [Feed](http://www.welt.de/?service=Rss) - German
 - ✅ [Sueddeutsche.de](http://sueddeutsche.de/) - [Feed](http://rss.sueddeutsche.de/rss/Wirtschaft) - German
@@ -7414,6 +7416,9 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Spain
 
+- ✅ [Revista gastronómica Tips & Recipes](https://www.quickplatesclub.com/cocina) Food - [Feed](https://www.quickplatesclub.com/feeds/tips.xml) - Spanish
+- ✅ [Se ha liado](https://www.quickplatesclub.com/se-ha-liado) Entertainment - [Feed](https://www.quickplatesclub.com/feeds/se-ha-liado.xml) - Spanish
+- ✅ [Hills of Fashion](https://www.quickplatesclub.com/hills-of-fashion.html) Fashion - [Feed](https://www.quickplatesclub.com/feeds/hills-of-fashion.xml) - Spanish
 - ✅ [DCT NEWS](https://www.quickplatesclub.com/dct-news.html) News - [Feed](https://www.quickplatesclub.com/feeds/dct-news.xml) - Spanish
 - ✅ [Wait, Is That Real?](https://www.quickplatesclub.com/wait-is-that-real.html) Science - [Feed](https://www.quickplatesclub.com/wait-is-that-real/descubrimientos/rss.xml) - Spanish
 - ✅ [10 Minutos para Hoteleros](https://es.10minhotel.com) Hospitality - [Feed](https://es.10minhotel.com/feed/) - Spanish

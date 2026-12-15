@@ -34902,6 +34902,22 @@
   ],
   "DEU": [
     {
+      "publication_name": "Intelligent Eating",
+      "publication_website_uri": "https://intelligenteating.de/",
+      "category": "Food",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://intelligenteating.de/rezepte/feed.xml",
+          "gated": false,
+          "category": "Food"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "food"
+      ]
+    },
+    {
       "publication_name": "Stimme der Geringsten",
       "publication_website_uri": "https://stimme-der-geringsten.de",
       "category": "Health",
@@ -37369,6 +37385,23 @@
     }
   ],
   "DNK": [
+    {
+      "publication_name": "Vidensbank Universet",
+      "publication_website_uri": "https://vidensbankuniverset.dk/",
+      "category": "Science & History",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://vidensbankuniverset.dk/feed/",
+          "gated": false,
+          "category": "Science & History"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "science_tech",
+        "culture_arts"
+      ]
+    },
     {
       "publication_name": "Borsen",
       "publication_website_uri": "http://borsen.dk/",
@@ -39838,6 +39871,54 @@
     }
   ],
   "ESP": [
+    {
+      "publication_name": "Revista gastronómica Tips & Recipes",
+      "publication_website_uri": "https://www.quickplatesclub.com/cocina",
+      "category": "Food",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.quickplatesclub.com/feeds/tips.xml",
+          "gated": false,
+          "category": "Food"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "food"
+      ]
+    },
+    {
+      "publication_name": "Se ha liado",
+      "publication_website_uri": "https://www.quickplatesclub.com/se-ha-liado",
+      "category": "Entertainment",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.quickplatesclub.com/feeds/se-ha-liado.xml",
+          "gated": false,
+          "category": "Entertainment"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "entertainment"
+      ]
+    },
+    {
+      "publication_name": "Hills of Fashion",
+      "publication_website_uri": "https://www.quickplatesclub.com/hills-of-fashion.html",
+      "category": "Fashion",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.quickplatesclub.com/feeds/hills-of-fashion.xml",
+          "gated": false,
+          "category": "Fashion"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "style_beauty"
+      ]
+    },
     {
       "publication_name": "DCT NEWS",
       "publication_website_uri": "https://www.quickplatesclub.com/dct-news.html",
