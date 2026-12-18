@@ -28293,23 +28293,6 @@
   ],
   "CHE": [
     {
-      "publication_name": "The Cryptonomist",
-      "publication_website_uri": "https://en.cryptonomist.ch/",
-      "category": "Crypto",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://en.cryptonomist.ch/feed/",
-          "gated": false,
-          "category": "Crypto"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business",
-        "science_tech"
-      ]
-    },
-    {
       "publication_name": "Tages Anzeiger",
       "publication_website_uri": "http://tagesanzeiger.ch/",
       "publication_rss_feed_uris": [
@@ -34902,39 +34885,6 @@
   ],
   "DEU": [
     {
-      "publication_name": "Intelligent Eating",
-      "publication_website_uri": "https://intelligenteating.de/",
-      "category": "Food",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://intelligenteating.de/rezepte/feed.xml",
-          "gated": false,
-          "category": "Food"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "food"
-      ]
-    },
-    {
-      "publication_name": "Stimme der Geringsten",
-      "publication_website_uri": "https://stimme-der-geringsten.de",
-      "category": "Health",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://stimme-der-geringsten.de/rss.xml",
-          "gated": false,
-          "category": "Health"
-        }
-      ],
-      "publication_type": "magazine",
-      "categories": [
-        "health",
-        "news_politics"
-      ]
-    },
-    {
       "publication_name": "DIE WELT",
       "publication_website_uri": "http://welt.de/",
       "publication_rss_feed_uris": [
@@ -37386,23 +37336,6 @@
   ],
   "DNK": [
     {
-      "publication_name": "Vidensbank Universet",
-      "publication_website_uri": "https://vidensbankuniverset.dk/",
-      "category": "Science & History",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://vidensbankuniverset.dk/feed/",
-          "gated": false,
-          "category": "Science & History"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech",
-        "culture_arts"
-      ]
-    },
-    {
       "publication_name": "Borsen",
       "publication_website_uri": "http://borsen.dk/",
       "publication_rss_feed_uris": [
@@ -39271,38 +39204,6 @@
   ],
   "EGY": [
     {
-      "publication_name": "مساحة خبر",
-      "publication_website_uri": "https://masahatkhabar.com/",
-      "category": "General News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://masahatkhabar.com/feed/",
-          "gated": false,
-          "category": "General News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "El Asema Alaan (العاصمة الآن)",
-      "publication_website_uri": "https://elasemaalaan.com",
-      "category": "News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://elasemaalaan.com/rss.xml",
-          "gated": false,
-          "category": "News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "Shorouk",
       "publication_website_uri": "http://www.shorouknews.com/",
       "publication_rss_feed_uris": [
@@ -39871,120 +39772,6 @@
     }
   ],
   "ESP": [
-    {
-      "publication_name": "Revista gastronómica Tips & Recipes",
-      "publication_website_uri": "https://www.quickplatesclub.com/cocina",
-      "category": "Food",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.quickplatesclub.com/feeds/tips.xml",
-          "gated": false,
-          "category": "Food"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "food"
-      ]
-    },
-    {
-      "publication_name": "Se ha liado",
-      "publication_website_uri": "https://www.quickplatesclub.com/se-ha-liado",
-      "category": "Entertainment",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.quickplatesclub.com/feeds/se-ha-liado.xml",
-          "gated": false,
-          "category": "Entertainment"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "entertainment"
-      ]
-    },
-    {
-      "publication_name": "Hills of Fashion",
-      "publication_website_uri": "https://www.quickplatesclub.com/hills-of-fashion.html",
-      "category": "Fashion",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.quickplatesclub.com/feeds/hills-of-fashion.xml",
-          "gated": false,
-          "category": "Fashion"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "style_beauty"
-      ]
-    },
-    {
-      "publication_name": "DCT NEWS",
-      "publication_website_uri": "https://www.quickplatesclub.com/dct-news.html",
-      "category": "News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.quickplatesclub.com/feeds/dct-news.xml",
-          "gated": false,
-          "category": "News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news",
-        "sports"
-      ]
-    },
-    {
-      "publication_name": "Wait, Is That Real?",
-      "publication_website_uri": "https://www.quickplatesclub.com/wait-is-that-real.html",
-      "category": "Science",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.quickplatesclub.com/wait-is-that-real/descubrimientos/rss.xml",
-          "gated": false,
-          "category": "Science"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
-    {
-      "publication_name": "10 Minutos para Hoteleros",
-      "publication_website_uri": "https://es.10minhotel.com",
-      "category": "Hospitality",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://es.10minhotel.com/feed/",
-          "gated": false,
-          "category": "Hospitality"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business",
-        "travel"
-      ]
-    },
-    {
-      "publication_name": "Weblimpieza",
-      "publication_website_uri": "https://weblimpieza.com/",
-      "category": "Professional Cleaning",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://weblimpieza.com/feed/",
-          "gated": false,
-          "category": "Professional Cleaning"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
     {
       "publication_name": "AutosOcasion",
       "publication_website_uri": "https://www.autosocasion.com/",
@@ -45871,55 +45658,6 @@
     }
   ],
   "FRA": [
-    {
-      "publication_name": "Le 10 Minutes Hôtelier",
-      "publication_website_uri": "https://10minhotel.com",
-      "category": "Hospitality",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://10minhotel.com/feed/",
-          "gated": false,
-          "category": "Hospitality"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business",
-        "travel"
-      ]
-    },
-    {
-      "publication_name": "La Gazette Crypto",
-      "publication_website_uri": "https://lagazettecrypto.fr/",
-      "category": "Crypto",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://lagazettecrypto.fr/feed/",
-          "gated": false,
-          "category": "Crypto"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "La Gazette IA",
-      "publication_website_uri": "https://lagazetteia.fr/",
-      "category": "Artificial Intelligence",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://lagazetteia.fr/feed/",
-          "gated": false,
-          "category": "Artificial Intelligence"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
     {
       "publication_name": "France 24",
       "publication_website_uri": "https://www.france24.com/fr",
@@ -52519,77 +52257,12 @@
   ],
   "GLOBAL": [
     {
-      "publication_name": "The Apex Index",
-      "publication_website_uri": "https://the-apexindex.com/",
-      "category": "Business",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://the-apexindex.com/rss.xml",
-          "gated": false,
-          "category": "Business"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "10 Minutes News for Hoteliers",
-      "publication_website_uri": "https://en.10minhotel.com",
-      "category": "Hospitality",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://en.10minhotel.com/feed/",
-          "gated": false,
-          "category": "Hospitality"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business",
-        "travel"
-      ]
-    },
-    {
-      "publication_name": "Nimda Pulse",
-      "publication_website_uri": "https://nimda.in/",
-      "category": "General News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://nimda.in/feed/",
-          "gated": false,
-          "category": "General News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "City Press Release",
-      "publication_website_uri": "https://citypressrelease.com",
-      "category": "Press Releases",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://citypressrelease.com/feeds/newsroom.xml",
-          "gated": false,
-          "category": "Press Releases"
-        }
-      ],
-      "publication_type": "wire_agency",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "AI Arabic (AI بالعربي)",
-      "publication_website_uri": "https://aiarabic.com",
+      "publication_name": "PrivNews",
+      "publication_website_uri": "https://www.privnews.com/en/",
       "category": "Technology",
       "publication_rss_feed_uris": [
         {
-          "uri": "https://aiarabic.com/feed",
+          "uri": "https://www.privnews.com/en/feed/",
           "gated": false,
           "category": "Technology"
         }
@@ -52600,69 +52273,20 @@
       ]
     },
     {
-      "publication_name": "MA Hotels (إم إيه هوتيلز)",
-      "publication_website_uri": "https://mahotels.net",
-      "category": "Hospitality",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://mahotels.net/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d9%88%d9%85%d9%84%d9%81%d8%a7%d8%aa/feed",
-          "gated": false,
-          "category": "Hospitality"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business",
-        "travel"
-      ]
-    },
-    {
-      "publication_name": "White Space Crypto",
-      "publication_website_uri": "https://www.whitespacecrypto.com/newsroom",
-      "category": "Crypto",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.whitespacecrypto.com/newsroom/feed.xml",
-          "gated": false,
-          "category": "Crypto"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business",
-        "science_tech"
-      ]
-    },
-    {
-      "publication_name": "Edition Business",
-      "publication_website_uri": "https://www.edition.business/es",
+      "publication_name": "The Kora Ledger",
+      "publication_website_uri": "https://thekoraledger.com/",
       "category": "Business",
       "publication_rss_feed_uris": [
         {
-          "uri": "https://www.edition.business/es/rss.xml",
+          "uri": "https://thekoraledger.com/feed.xml",
           "gated": false,
           "category": "Business"
         }
       ],
       "publication_type": "digital_native",
       "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "IPL.com",
-      "publication_website_uri": "https://www.ipl.com/",
-      "category": "Cricket",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.ipl.com/rss",
-          "gated": false,
-          "category": "Cricket"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "sports"
+        "business",
+        "news_politics"
       ]
     },
     {
@@ -55013,22 +54637,6 @@
     }
   ],
   "GRC": [
-    {
-      "publication_name": "Mosaiko24",
-      "publication_website_uri": "https://www.mosaiko24.gr/",
-      "category": "General News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.mosaiko24.gr/feeds/posts/default?alt=rss",
-          "gated": false,
-          "category": "General News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
     {
       "publication_name": "in.gr",
       "publication_website_uri": "http://in.gr/",
@@ -60255,36 +59863,20 @@
   ],
   "IND": [
     {
-      "publication_name": "Chaitanya Jwala",
-      "publication_website_uri": "https://chaitanyajwala.com/",
-      "category": "General News",
+      "publication_name": "Telugu Vaadi TV",
+      "publication_website_uri": "https://www.teluguvaaditv.com/",
+      "category": "News",
       "publication_rss_feed_uris": [
         {
-          "uri": "https://chaitanyajwala.com/rss.xml",
+          "uri": "https://www.teluguvaaditv.com/feeds/posts/default?alt=rss",
           "gated": false,
-          "category": "General News"
+          "category": "News"
         }
       ],
       "publication_type": "digital_native",
       "categories": [
         "general_news",
         "regional_news"
-      ]
-    },
-    {
-      "publication_name": "NewX",
-      "publication_website_uri": "https://newx.in",
-      "category": "General News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://newx.in/en/feed",
-          "gated": false,
-          "category": "General News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
       ]
     },
     {
@@ -67435,115 +67027,6 @@
   ],
   "ITA": [
     {
-      "publication_name": "La Tua Dieta Personalizzata",
-      "publication_website_uri": "https://www.latuadietapersonalizzata.it",
-      "category": "Food",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.latuadietapersonalizzata.it/feed/",
-          "gated": false,
-          "category": "Food"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "food",
-        "health"
-      ]
-    },
-    {
-      "publication_name": "10 Minuti per Hospitality",
-      "publication_website_uri": "https://it.10minhotel.com",
-      "category": "Hospitality",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://it.10minhotel.com/feed/",
-          "gated": false,
-          "category": "Hospitality"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business",
-        "travel"
-      ]
-    },
-    {
-      "publication_name": "DonnaUp!",
-      "publication_website_uri": "https://donnaup.it",
-      "category": "Entertainment",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://donnaup.it/feed/",
-          "gated": false,
-          "category": "Entertainment"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "entertainment",
-        "lifestyle"
-      ]
-    },
-    {
-      "publication_name": "AziendaBanca",
-      "publication_website_uri": "https://www.aziendabanca.it/",
-      "category": "Business",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.aziendabanca.it/feedrss/notizie",
-          "gated": false,
-          "category": "Business"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "Energia & Mercato",
-      "publication_website_uri": "https://www.energiamercato.it/",
-      "category": "Business",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.energiamercato.it/feedrss/em-02",
-          "gated": false,
-          "category": "Business"
-        },
-        {
-          "uri": "https://www.energiamercato.it/feedrss/em-newsletter-legal",
-          "gated": false,
-          "category": "Business"
-        },
-        {
-          "uri": "https://www.energiamercato.it/feedrss/em-installatori",
-          "gated": false,
-          "category": "Business"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "TGFlash24",
-      "publication_website_uri": "https://www.tgflash24.it/",
-      "category": "General News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.tgflash24.it/feed/",
-          "gated": false,
-          "category": "General News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "La Repubblica",
       "publication_website_uri": "http://repubblica.it/",
       "publication_rss_feed_uris": [
@@ -69208,22 +68691,6 @@
     }
   ],
   "JAM": [
-    {
-      "publication_name": "Jamaica Homes News",
-      "publication_website_uri": "https://news.jamaica-homes.com",
-      "category": "Real Estate",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://news.jamaica-homes.com/feed/",
-          "gated": false,
-          "category": "Real Estate"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
     {
       "publication_name": "Jamaica Gleaner",
       "publication_website_uri": "http://jamaica-gleaner.com/",
@@ -72780,23 +72247,6 @@
     }
   ],
   "KOR": [
-    {
-      "publication_name": "K Trendy News",
-      "publication_website_uri": "https://www.k-trendynews.com/",
-      "category": "Culture News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.k-trendynews.com/rss/allArticle.xml",
-          "gated": false,
-          "category": "Culture News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "culture_arts",
-        "general_news"
-      ]
-    },
     {
       "publication_name": "DongA.com",
       "publication_website_uri": "http://donga.com/",
@@ -76896,22 +76346,6 @@
     }
   ],
   "MAR": [
-    {
-      "publication_name": "Darb24",
-      "publication_website_uri": "https://darb24.com/",
-      "category": "General News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://darb24.com/feed/",
-          "gated": false,
-          "category": "General News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
     {
       "publication_name": "Hespress",
       "publication_website_uri": "http://www.hespress.com/",
@@ -85799,19 +85233,19 @@
   ],
   "NLD": [
     {
-      "publication_name": "Gemeente Amsterdam",
-      "publication_website_uri": "https://www.amsterdam.nl",
-      "category": "Government News: Amsterdam",
+      "publication_name": "Nederland Trends Daily",
+      "publication_website_uri": "https://nederlandtrendsdaily2026.blogspot.com/",
+      "category": "News",
       "publication_rss_feed_uris": [
         {
-          "uri": "https://www.amsterdam.nl/nieuws/nieuwsoverzicht/?rss=true",
+          "uri": "https://nederlandtrendsdaily2026.blogspot.com/feeds/posts/default?alt=rss",
           "gated": false,
-          "category": "Government News: Amsterdam"
+          "category": "News"
         }
       ],
-      "publication_type": "government",
+      "publication_type": "digital_native",
       "categories": [
-        "government"
+        "general_news"
       ]
     },
     {
@@ -97892,6 +97326,22 @@
   ],
   "RUS": [
     {
+      "publication_name": "Крипто Среда",
+      "publication_website_uri": "https://cryptosreda.ru/",
+      "category": "Finance",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://cryptosreda.ru/feed/",
+          "gated": false,
+          "category": "Finance"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "publication_name": "RIA Novosti",
       "publication_website_uri": "http://ria.ru/",
       "publication_rss_feed_uris": [
@@ -106795,22 +106245,6 @@
   ],
   "TUR": [
     {
-      "publication_name": "Kent Ağrı",
-      "publication_website_uri": "https://kentagri.com.tr/",
-      "category": "Regional News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://kentagri.com.tr/rss.xml",
-          "gated": false,
-          "category": "Regional News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "regional_news"
-      ]
-    },
-    {
       "publication_name": "Vatan",
       "publication_website_uri": "http://gazetevatan.com/",
       "publication_rss_feed_uris": [
@@ -109831,23 +109265,6 @@
     }
   ],
   "USA": [
-    {
-      "publication_name": "The Boston Report",
-      "publication_website_uri": "https://thebostonreport.com/",
-      "category": "Regional News: Massachusetts",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://thebostonreport.com/feed/",
-          "gated": false,
-          "category": "Regional News: Massachusetts"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "regional_news",
-        "general_news"
-      ]
-    },
     {
       "publication_name": "HeadlinesXtra",
       "publication_website_uri": "https://headlinesxtra.com/",
@@ -150199,6 +149616,32 @@
   "BLM": [],
   "GEO": [
     {
+      "publication_name": "Batumi.house",
+      "publication_website_uri": "https://batumi.house/",
+      "category": "News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://batumi.house/rss.xml",
+          "gated": false,
+          "category": "News"
+        },
+        {
+          "uri": "https://batumi.house/en/rss.xml",
+          "gated": false,
+          "category": "News"
+        },
+        {
+          "uri": "https://batumi.house/ka/rss.xml",
+          "gated": false,
+          "category": "News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
+    {
       "publication_name": "Civil Georgia",
       "publication_website_uri": "https://civil.ge/",
       "category": "News",
@@ -153466,38 +152909,6 @@
   ],
   "SAU": [
     {
-      "publication_name": "Abniya (أبنية)",
-      "publication_website_uri": "https://modularsa.com",
-      "category": "Construction and Real Estate",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://modularsa.com/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/feed",
-          "gated": false,
-          "category": "Construction and Real Estate"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "Sollywood (سوليوود)",
-      "publication_website_uri": "https://sollywood.com.sa",
-      "category": "Entertainment",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://sollywood.com.sa/feed/",
-          "gated": false,
-          "category": "Entertainment"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "entertainment"
-      ]
-    },
-    {
       "publication_name": "Asharq Al-Awsat",
       "publication_website_uri": "https://aawsat.com",
       "category": "News",
@@ -153622,22 +153033,6 @@
     }
   ],
   "SDN": [
-    {
-      "publication_name": "Al Safwa (الصّفوة)",
-      "publication_website_uri": "https://elsfwah.com",
-      "category": "Sports",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://elsfwah.com/feed/",
-          "gated": false,
-          "category": "Sports"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "sports"
-      ]
-    },
     {
       "publication_name": "Sudan Tribune (سودان تربيون)",
       "publication_website_uri": "https://sudantribune.net",

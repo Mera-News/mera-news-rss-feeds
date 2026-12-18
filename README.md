@@ -2,10 +2,6 @@
 
 **See [CONTRIBUTION.md](CONTRIBUTION.md) for instructions on how to contribute.**
 
-## Licence
-
-The upstream's part is MIT as its package.json declares. Mera Labs' additions are CC0 1.0 Universal. See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
-
 ----------
 
 ## Legend
@@ -2808,7 +2804,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Denmark
 
-- ✅ [Vidensbank Universet](https://vidensbankuniverset.dk/) Science & History - [Feed](https://vidensbankuniverset.dk/feed/) - Danish
 - ✅ [Borsen](http://borsen.dk/) - [Feed](http://borsen.dk/rss/) - Danish
 - ✅ [DR (Danmarks Radio)](https://www.dr.dk) News - [Feed](https://www.dr.dk/nyheder/service/feeds/allenyheder) - Danish
 - ✅ [DR (Danmarks Radio)](https://www.dr.dk) News - [Feed](https://www.dr.dk/nyheder/service/feeds/indland) - Danish
@@ -2920,8 +2915,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Egypt
 
-- ✅ [مساحة خبر](https://masahatkhabar.com/) General News - [Feed](https://masahatkhabar.com/feed/) - Arabic
-- ✅ [El Asema Alaan (العاصمة الآن)](https://elasemaalaan.com) News - [Feed](https://elasemaalaan.com/rss.xml) - Arabic
 - ✅ [Shorouk](http://www.shorouknews.com/) - [Feed](http://www.shorouknews.com/columns/rss/) - Arabic
 - ✅ [Al-Masry Al-Youm](https://www.almasryalyoum.com/) News - [Feed](https://www.almasryalyoum.com/rss/rssfeeds) - Arabic
 - ✅ [Egypt Independent](https://egyptindependent.com/) News - [Feed](https://egyptindependent.com/feed/) - English
@@ -3188,9 +3181,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## France
 
-- ✅ [Le 10 Minutes Hôtelier](https://10minhotel.com) Hospitality - [Feed](https://10minhotel.com/feed/) - French
-- ✅ [La Gazette Crypto](https://lagazettecrypto.fr/) Crypto - [Feed](https://lagazettecrypto.fr/feed/) - French
-- ✅ [La Gazette IA](https://lagazetteia.fr/) Artificial Intelligence - [Feed](https://lagazetteia.fr/feed/) - French
 - ✅ [France 24](https://www.france24.com/fr) - [Feed](https://www.france24.com/fr/rss) - French
 - ✅ [Le Monde](https://www.lemonde.fr/fr) - [Feed](https://www.lemonde.fr/rss/une.xml) - French
 - ✅ [Le Figaro](https://www.lefigaro.fr/) - [Feed](https://www.lefigaro.fr/rss/figaro_actualites.xml) - French
@@ -3321,6 +3311,9 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Georgia
 
+- ✅ [Batumi.house](https://batumi.house/) News - [Feed](https://batumi.house/rss.xml) - Russian
+- ✅ [Batumi.house](https://batumi.house/) News - [Feed](https://batumi.house/en/rss.xml) - English
+- ✅ [Batumi.house](https://batumi.house/) News - [Feed](https://batumi.house/ka/rss.xml) - Georgian
 - ✅ [Civil Georgia](https://civil.ge/) - [Feed](https://civil.ge/feed) - English
 - ✅ [Netgazeti](https://netgazeti.ge/) - [Feed](https://netgazeti.ge/feed/) - English
 - ✅ [Publika](https://publika.ge/) - [Feed](https://publika.ge/feed/) - Georgian
@@ -3339,8 +3332,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Germany
 
-- ✅ [Intelligent Eating](https://intelligenteating.de/) Food - [Feed](https://intelligenteating.de/rezepte/feed.xml) - German
-- ✅ [Stimme der Geringsten](https://stimme-der-geringsten.de) Health - [Feed](https://stimme-der-geringsten.de/rss.xml) - German
 - ✅ [DIE WELT](http://welt.de/) - [Feed](http://www.welt.de/?service=Rss) - German
 - ✅ [Sueddeutsche.de](http://sueddeutsche.de/) - [Feed](http://rss.sueddeutsche.de/rss/Wirtschaft) - German
 - ✅ [STERN](http://stern.de/) - [Feed](http://www.stern.de/feed/standard/all/) - German
@@ -3549,7 +3540,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Greece
 
-- ✅ [Mosaiko24](https://www.mosaiko24.gr/) General News - [Feed](https://www.mosaiko24.gr/feeds/posts/default?alt=rss) - Greek
 - ✅ [in.gr](http://in.gr/) - [Feed](http://rss.in.gr/Netvolution.Site.Engine.PageHandler.axd?rid=2&pid=250&la=1&si=1) - Greek
 - ✅ [Newsbomb.gr](http://newsbomb.gr/) - [Feed](http://feeds.feedburner.com/newsbombgr) - Greek
 - ✅ [NewsIt.gr](http://newsit.gr/) - [Feed](http://www.newsit.gr/rss/artrss.php) - Greek
@@ -3912,8 +3902,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## India
 
-- ✅ [Chaitanya Jwala](https://chaitanyajwala.com/) General News - [Feed](https://chaitanyajwala.com/rss.xml) - Telugu
-- ✅ [NewX](https://newx.in) General News - [Feed](https://newx.in/en/feed) - English
+- ✅ [Telugu Vaadi TV](https://www.teluguvaaditv.com/) News - [Feed](https://www.teluguvaaditv.com/feeds/posts/default?alt=rss) - Telugu
 - ✅ [Hosa Suddi](https://hosasuddi.in/) News (Kannada) - [Feed](https://hosasuddi.in/feed/) - Kannada
 - ✅ [Times of India](http://timesofindia.indiatimes.com/) Mumbai - [Feed](http://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms) - English
 - ✅ [Times of India](http://timesofindia.indiatimes.com/) Delhi - [Feed](http://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms) - English
@@ -4514,14 +4503,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Italy
 
-- ✅ [La Tua Dieta Personalizzata](https://www.latuadietapersonalizzata.it) Food - [Feed](https://www.latuadietapersonalizzata.it/feed/) - Italian
-- ✅ [10 Minuti per Hospitality](https://it.10minhotel.com) Hospitality - [Feed](https://it.10minhotel.com/feed/) - Italian
-- ✅ [DonnaUp!](https://donnaup.it) Entertainment - [Feed](https://donnaup.it/feed/) - Italian
-- ✅ [AziendaBanca](https://www.aziendabanca.it/) Business - [Feed](https://www.aziendabanca.it/feedrss/notizie) - Italian
-- ✅ [Energia & Mercato](https://www.energiamercato.it/) Business - [Feed](https://www.energiamercato.it/feedrss/em-02) - Italian
-- ✅ [Energia & Mercato](https://www.energiamercato.it/) Business - [Feed](https://www.energiamercato.it/feedrss/em-newsletter-legal) - Italian
-- ✅ [Energia & Mercato](https://www.energiamercato.it/) Business - [Feed](https://www.energiamercato.it/feedrss/em-installatori) - Italian
-- ✅ [TGFlash24](https://www.tgflash24.it/) General News - [Feed](https://www.tgflash24.it/feed/) - Italian
 - ✅ [La Repubblica](http://repubblica.it/) - [Feed](http://www.repubblica.it/rss/homepage/rss2.0.xml) - Italian
 - ✅ [ANSA.it](http://ansa.it/) - [Feed](http://www.ansa.it/english/english_rss.xml) - Italian
 - ✅ [TGcom24](http://tgcom24.mediaset.it/) - [Feed](http://www.tgcom24.mediaset.it/rss/homepage.xml) - Italian
@@ -4635,7 +4616,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Jamaica
 
-- ✅ [Jamaica Homes News](https://news.jamaica-homes.com) Real Estate - [Feed](https://news.jamaica-homes.com/feed/) - English
 - ✅ [Jamaica Gleaner](http://jamaica-gleaner.com/) - [Feed](http://jamaica-gleaner.com/feed/rss.xml) - English
 - ✅ [The Jamaica Star](http://jamaica-star.com/) - [Feed](http://jamaica-star.com/feed/news.xml) - English
 - ❌ [Jamaica Observer](https://www.jamaicaobserver.com) News - [Feed](https://www.jamaicaobserver.com/?feed=rss2)
@@ -5551,7 +5531,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Morocco
 
-- ✅ [Darb24](https://darb24.com/) General News - [Feed](https://darb24.com/feed/) - Arabic
 - ✅ [Hespress](http://www.hespress.com/) - [Feed](http://www.hespress.com/feed/index.rss) - Arabic
 - ✅ [yabiladi.com](http://www.yabiladi.com/) - [Feed](http://www.yabiladi.com/rss/?url=rubrik/) - French
 - ❌ [Elbotola.com](http://www.elbotola.com/) - [Feed](http://www.elbotola.com/feeds/)
@@ -5692,7 +5671,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Netherlands
 
-- ✅ [Gemeente Amsterdam](https://www.amsterdam.nl) Government News: Amsterdam - [Feed](https://www.amsterdam.nl/nieuws/nieuwsoverzicht/?rss=true) - Dutch
+- ✅ [Nederland Trends Daily](https://nederlandtrendsdaily2026.blogspot.com/) News - [Feed](https://nederlandtrendsdaily2026.blogspot.com/feeds/posts/default?alt=rss) - Dutch
 - ✅ [AT5](https://www.at5.nl/) News - [Feed](https://rss.at5.nl/rss) - Dutch
 - ✅ [AT5](https://www.at5.nl/) Background - [Feed](https://rss.at5.nl/rss/achtergrond) - Dutch
 - ✅ [AT5](https://www.at5.nl/) Culture - [Feed](https://rss.at5.nl/rss/cultuur) - Dutch
@@ -6772,6 +6751,7 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Russian Federation
 
+- ✅ [Крипто Среда](https://cryptosreda.ru/) Finance - [Feed](https://cryptosreda.ru/feed/) - Russian
 - ❌ [RIA Novosti](http://ria.ru/) - [Feed](https://ria.ru/export/rss2/index.xml)
 - ✅ [Utro.ru](http://utro.ru/) - [Feed](http://www.utro.ru/export/rss2.xml) - Russian
 - ✅ [infox.ru](http://infox.ru/) - [Feed](http://www.infox.ru/rss.xml) - Russian
@@ -6992,8 +6972,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Saudi Arabia
 
-- ✅ [Abniya (أبنية)](https://modularsa.com) Construction and Real Estate - [Feed](https://modularsa.com/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/feed) - Arabic
-- ✅ [Sollywood (سوليوود)](https://sollywood.com.sa) Entertainment - [Feed](https://sollywood.com.sa/feed/) - Arabic
 - ✅ [Asharq Al-Awsat](https://aawsat.com) News - [Feed](https://aawsat.com/feed) - Arabic
 - ✅ [Asharq Al-Awsat](https://aawsat.com) News - [Feed](https://english.aawsat.com/feed) - Arabic
 - ✅ [Ajel](https://ajel.sa) News - [Feed](https://ajel.sa/rss.xml) - Arabic
@@ -7331,7 +7309,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## South Korea
 
-- ✅ [K Trendy News](https://www.k-trendynews.com/) Culture News - [Feed](https://www.k-trendynews.com/rss/allArticle.xml) - Korean
 - ✅ [DongA.com](http://donga.com/) - [Feed](http://rss.donga.com/sports.xml) - Korean
 - ✅ [The Dong-A Ilbo](https://www.donga.com) News - [Feed](https://rss.donga.com/total.xml) - Korean
 - ✅ [Chosun Ilbo](https://www.chosun.com) News - [Feed](https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml) - Korean
@@ -7416,13 +7393,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Spain
 
-- ✅ [Revista gastronómica Tips & Recipes](https://www.quickplatesclub.com/cocina) Food - [Feed](https://www.quickplatesclub.com/feeds/tips.xml) - Spanish
-- ✅ [Se ha liado](https://www.quickplatesclub.com/se-ha-liado) Entertainment - [Feed](https://www.quickplatesclub.com/feeds/se-ha-liado.xml) - Spanish
-- ✅ [Hills of Fashion](https://www.quickplatesclub.com/hills-of-fashion.html) Fashion - [Feed](https://www.quickplatesclub.com/feeds/hills-of-fashion.xml) - Spanish
-- ✅ [DCT NEWS](https://www.quickplatesclub.com/dct-news.html) News - [Feed](https://www.quickplatesclub.com/feeds/dct-news.xml) - Spanish
-- ✅ [Wait, Is That Real?](https://www.quickplatesclub.com/wait-is-that-real.html) Science - [Feed](https://www.quickplatesclub.com/wait-is-that-real/descubrimientos/rss.xml) - Spanish
-- ✅ [10 Minutos para Hoteleros](https://es.10minhotel.com) Hospitality - [Feed](https://es.10minhotel.com/feed/) - Spanish
-- ✅ [Weblimpieza](https://weblimpieza.com/) Professional Cleaning - [Feed](https://weblimpieza.com/feed/) - Spanish
 - ✅ [AutosOcasion](https://www.autosocasion.com/) Motor - [Feed](https://www.autosocasion.com/rss.xml) - Spanish
 - ✅ [EL PAIS](https://elpais.com/) - [Feed](https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada) - Spanish
 - ✅ [elmundo.es](https://elmundo.es/) - [Feed](https://e00-elmundo.uecdn.es/rss/portada.xml) - Spanish
@@ -7686,7 +7656,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Sudan
 
-- ✅ [Al Safwa (الصّفوة)](https://elsfwah.com) Sports - [Feed](https://elsfwah.com/feed/) - Arabic
 - ✅ [Sudan Tribune (سودان تربيون)](https://sudantribune.net) News - [Feed](https://sudantribune.net/feed) - Arabic
 - ✅ [Dabanga Radio TV Online](https://www.dabangasudan.org) News - [Feed](https://www.dabangasudan.org/en/feed) - English
 - ✅ [Dabanga Radio TV Online](https://www.dabangasudan.org) News - [Feed](https://www.dabangasudan.org/ar/feed) - Arabic
@@ -7856,7 +7825,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Switzerland
 
-- ✅ [The Cryptonomist](https://en.cryptonomist.ch/) Crypto - [Feed](https://en.cryptonomist.ch/feed/) - English
 - ✅ [Tages Anzeiger](http://tagesanzeiger.ch/) - [Feed](http://www.tagesanzeiger.ch/rss.html) - German
 - ✅ [Neue Zuercher Zeitung](http://nzz.ch/) - [Feed](http://www.nzz.ch/startseite.rss) - German
 - ✅ [SRF Sport](http://sport.sf.tv/) - [Feed](http://www.srf.ch/sport/bnf/rss/718) - German
@@ -8124,7 +8092,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Türkiye
 
-- ✅ [Kent Ağrı](https://kentagri.com.tr/) Regional News - [Feed](https://kentagri.com.tr/rss.xml) - Turkish
 - ✅ [Vatan](http://gazetevatan.com/) - [Feed](http://www.gazetevatan.com/rss/gundem.xml) - Turkish
 - ✅ [Sabah](http://sabah.com.tr/) - [Feed](http://www.sabah.com.tr/rss/anasayfa.xml) - Turkish
 - ✅ [mynet haber](http://www.mynet.com/haber/) - [Feed](http://www.mynet.com/haber/rss/sondakika) - Turkish
@@ -8635,7 +8602,6 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## United States of America
 
-- ✅ [The Boston Report](https://thebostonreport.com/) Regional News: Massachusetts - [Feed](https://thebostonreport.com/feed/) - English
 - ✅ [HeadlinesXtra](https://headlinesxtra.com/) General News - [Feed](https://headlinesxtra.com/feed/) - English
 - ✅ [The Free Financial Advisor](https://www.thefreefinancialadvisor.com/) Personal Finance - [Feed](https://www.thefreefinancialadvisor.com/feed/) - English
 - ✅ [Everybody Loves Your Money](https://www.everybodylovesyourmoney.com/) Personal Finance - [Feed](https://www.everybodylovesyourmoney.com/feed) - English
@@ -11062,15 +11028,8 @@ The upstream's part is MIT as its package.json declares. Mera Labs' additions ar
 
 ## Global
 
-- ✅ [The Apex Index](https://the-apexindex.com/) Business - [Feed](https://the-apexindex.com/rss.xml) - English
-- ✅ [10 Minutes News for Hoteliers](https://en.10minhotel.com) Hospitality - [Feed](https://en.10minhotel.com/feed/) - English
-- ✅ [Nimda Pulse](https://nimda.in/) General News - [Feed](https://nimda.in/feed/) - English
-- ✅ [City Press Release](https://citypressrelease.com) Press Releases - [Feed](https://citypressrelease.com/feeds/newsroom.xml) - English
-- ✅ [AI Arabic (AI بالعربي)](https://aiarabic.com) Technology - [Feed](https://aiarabic.com/feed) - Arabic
-- ✅ [MA Hotels (إم إيه هوتيلز)](https://mahotels.net) Hospitality - [Feed](https://mahotels.net/archives/category/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d9%88%d9%85%d9%84%d9%81%d8%a7%d8%aa/feed) - Arabic
-- ✅ [White Space Crypto](https://www.whitespacecrypto.com/newsroom) Crypto - [Feed](https://www.whitespacecrypto.com/newsroom/feed.xml) - English
-- ✅ [Edition Business](https://www.edition.business/es) Business - [Feed](https://www.edition.business/es/rss.xml) - Spanish
-- ✅ [IPL.com](https://www.ipl.com/) Cricket - [Feed](https://www.ipl.com/rss) - English
+- ✅ [PrivNews](https://www.privnews.com/en/) Technology - [Feed](https://www.privnews.com/en/feed/) - English
+- ✅ [The Kora Ledger](https://thekoraledger.com/) Business - [Feed](https://thekoraledger.com/feed.xml) - English
 - ✅ [Future Feed](https://www.futurefeed.to/) Technology - [Feed](https://www.futurefeed.to/rss.xml) - English
 - ✅ [MaxGG News](https://maxgg.cc) Gaming - [Feed](https://maxgg.cc/feed.xml) - English
 - ✅ [TheBareNews](https://thebarenews.ai) General News - [Feed](https://thebarenews.ai/feed.xml) - English
