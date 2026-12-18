@@ -5689,7 +5689,7 @@
 - ✅ [RTL XL](https://www.rtlxl.nl) News - [Feed](https://www.rtlxl.nl/rss.xml) - Dutch
 - ✅ [Volkskrant](https://www.volkskrant.nl) News - [Feed](https://www.vk.nl/rss.xml) - Dutch
 - ✅ [Metro Nieuws](https://www.metronieuws.nl) News - [Feed](https://www.metronieuws.nl/feed) - Dutch
-- ✅ [Welgelichte Kringen](https://www.welingelichtekringen.nl) News - [Feed](https://www.welingelichtekringen.nl/feed) - Dutch
+- ✅ [Welingelichte Kringen](https://www.welingelichtekringen.nl) News - [Feed](https://www.welingelichtekringen.nl/feed) - Dutch
 - ✅ [Autoriteit Financiële Markten (AFM)](https://www.afm.nl) Financial Regulator - [Feed](https://www.afm.nl/rss) - Dutch
 - ❌ [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl) Data Protection Authority - [Feed](https://www.autoriteitpersoonsgegevens.nl/rss)
 - ❌ [National Cyber Security Centre (NCSC)](https://www.ncsc.nl) Cyber Security Authority - [Feed](https://feeds.ncsc.nl/nieuws.rss)
