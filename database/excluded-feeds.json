@@ -24,5 +24,21 @@
     "reason": "The address carried a credential (a key query value) that the publisher did not publish. Replaced by the publisher's public feed, https://dailycaller.com/feed/.",
     "evidence_urls": [],
     "excluded_on": "2026-11-18"
+  },
+  {
+    "country_code": "GEO",
+    "publication_name": "Batumi.house",
+    "publication_website_uri": "https://batumi.house/",
+    "feed_uris": [
+      "https://batumi.house/rss.xml",
+      "https://batumi.house/en/rss.xml",
+      "https://batumi.house/ka/rss.xml"
+    ],
+    "reason": "Real-estate guide site whose journal mixes local items with buying and renting guides. Its feeds carry no publish dates, and the same stories are repeated in three language feeds.",
+    "evidence_urls": [
+      "https://batumi.house/en/",
+      "https://batumi.house/en/rss.xml"
+    ],
+    "excluded_on": "2026-12-18"
   }
 ]

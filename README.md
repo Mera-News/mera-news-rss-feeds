@@ -3311,9 +3311,6 @@
 
 ## Georgia
 
-- ✅ [Batumi.house](https://batumi.house/) News - [Feed](https://batumi.house/rss.xml) - Russian
-- ✅ [Batumi.house](https://batumi.house/) News - [Feed](https://batumi.house/en/rss.xml) - English
-- ✅ [Batumi.house](https://batumi.house/) News - [Feed](https://batumi.house/ka/rss.xml) - Georgian
 - ✅ [Civil Georgia](https://civil.ge/) - [Feed](https://civil.ge/feed) - English
 - ✅ [Netgazeti](https://netgazeti.ge/) - [Feed](https://netgazeti.ge/feed/) - English
 - ✅ [Publika](https://publika.ge/) - [Feed](https://publika.ge/feed/) - Georgian

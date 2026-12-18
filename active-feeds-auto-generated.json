@@ -49349,40 +49349,6 @@
   ],
   "GEO": [
     {
-      "publication_name": "Batumi.house",
-      "publication_website_uri": "https://batumi.house/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://batumi.house/rss.xml",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "News",
-          "language_code": "ru",
-          "language_name": "Russian"
-        },
-        {
-          "uri": "https://batumi.house/en/rss.xml",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "News",
-          "language_code": "en",
-          "language_name": "English"
-        },
-        {
-          "uri": "https://batumi.house/ka/rss.xml",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "News",
-          "language_code": "ka",
-          "language_name": "Georgian"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "regional_news"
-      ]
-    },
-    {
       "publication_name": "Civil Georgia",
       "publication_website_uri": "https://civil.ge/",
       "publication_rss_feed_uris": [
