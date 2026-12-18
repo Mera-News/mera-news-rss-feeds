@@ -171414,24 +171414,6 @@
       ]
     },
     {
-      "publication_name": "Google Developers Blog",
-      "publication_website_uri": "https://developers.googleblog.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "http://feeds.feedburner.com/GDBcode",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Programming",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
-    {
       "publication_name": "Programming Throwdown",
       "publication_website_uri": "https://www.programmingthrowdown.com/",
       "publication_rss_feed_uris": [
@@ -172677,40 +172659,6 @@
       ]
     },
     {
-      "publication_name": "Steam",
-      "publication_website_uri": "https://store.steampowered.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://store.steampowered.com/feeds/news.xml",
-          "is_valid": false,
-          "validation_status": "invalid",
-          "category": "Gaming"
-        }
-      ],
-      "publication_type": "other",
-      "categories": [
-        "entertainment"
-      ]
-    },
-    {
-      "publication_name": "Xbox's Major Nelson",
-      "publication_website_uri": "https://majornelson.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://majornelson.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Gaming",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "entertainment"
-      ]
-    },
-    {
       "publication_name": "Ideal Home",
       "publication_website_uri": "https://www.idealhome.co.uk/",
       "publication_rss_feed_uris": [
@@ -173035,24 +172983,6 @@
       ]
     },
     {
-      "publication_name": "JetBrains Blog",
-      "publication_website_uri": "https://blog.jetbrains.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://blog.jetbrains.com/feed",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Programming",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
-    {
       "publication_name": "Scripting News",
       "publication_website_uri": "http://scripting.com/",
       "publication_rss_feed_uris": [
@@ -173094,42 +173024,6 @@
       "publication_rss_feed_uris": [
         {
           "uri": "https://stackabuse.com/rss/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Programming",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
-    {
-      "publication_name": "Stack Overflow Blog",
-      "publication_website_uri": "https://stackoverflow.blog/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://stackoverflow.blog/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Programming",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
-    {
-      "publication_name": "The GitHub Blog",
-      "publication_website_uri": "https://github.blog/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://github.blog/feed/",
           "is_valid": true,
           "validation_status": "valid",
           "category": "Programming",
@@ -173590,24 +173484,6 @@
       ]
     },
     {
-      "publication_name": "The Keyword",
-      "publication_website_uri": "https://www.blog.google/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.blog.google/rss/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Tech",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
-    {
       "publication_name": "The Next Web",
       "publication_website_uri": "https://thenextweb.com/",
       "publication_rss_feed_uris": [
@@ -173749,24 +173625,6 @@
       "publication_type": "digital_native",
       "categories": [
         "science_tech"
-      ]
-    },
-    {
-      "publication_name": "500px",
-      "publication_website_uri": "https://iso.500px.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://iso.500px.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Photography",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "culture_arts"
       ]
     },
     {

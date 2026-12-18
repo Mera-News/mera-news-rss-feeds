@@ -11050,7 +11050,6 @@
 - ✅ [Thrifty Decor Chick](https://www.thriftydecorchick.com/) Interior design - [Feed](http://feeds.feedburner.com/blogspot/ZBcZ) - English
 - ✅ [Yanko Design](https://www.yankodesign.com/) Interior design - [Feed](http://feeds.feedburner.com/yankodesign) - English
 - ❌ [MoneyNing](https://moneyning.com/) Personal finance - [Feed](http://feeds.feedburner.com/MoneyNing)
-- ✅ [Google Developers Blog](https://developers.googleblog.com/) Programming - [Feed](http://feeds.feedburner.com/GDBcode) - English
 - ❌ [Programming Throwdown](https://www.programmingthrowdown.com/) Programming - [Feed](http://feeds.feedburner.com/ProgrammingThrowdown)
 - ❌ [Software Engineering Radio](https://www.se-radio.net/) Programming - [Feed](http://feeds.feedburner.com/se-radio)
 - ✅ [Entrepreneur](https://www.entrepreneur.com/) Startups - [Feed](http://feeds.feedburner.com/entrepreneur/latest) - English
@@ -11127,8 +11126,6 @@
 - ✅ [IGN](http://feeds.ign.com/) Gaming - [Feed](http://feeds.ign.com/ign/all) - English
 - ✅ [Kotaku](https://kotaku.com/) Gaming - [Feed](https://kotaku.com/rss) - English
 - ✅ [Polygon](https://www.polygon.com/) Gaming - [Feed](https://www.polygon.com/rss/index.xml) - English
-- ❌ [Steam](https://store.steampowered.com/) Gaming - [Feed](https://store.steampowered.com/feeds/news.xml)
-- ✅ [Xbox's Major Nelson](https://majornelson.com/) Gaming - [Feed](https://majornelson.com/feed/) - English
 - ✅ [Ideal Home](https://www.idealhome.co.uk/) Interior design - [Feed](https://www.idealhome.co.uk/feed) - English
 - ✅ [The Design Files](https://thedesignfiles.net/) Interior design - [Feed](https://thedesignfiles.net/feed/) - English
 - ✅ [The Inspired Room](https://theinspiredroom.net/) Interior design - [Feed](https://theinspiredroom.net/feed/) - English
@@ -11147,12 +11144,9 @@
 - ✅ [Canon Rumors](https://www.canonrumors.com/) Photography - [Feed](https://www.canonrumors.com/feed/) - English
 - ✅ [PetaPixel](https://petapixel.com/) Photography - [Feed](https://petapixel.com/feed/) - English
 - ✅ [Code as Craft](https://codeascraft.com/) Programming - [Feed](https://codeascraft.com/feed/atom/) - English
-- ✅ [JetBrains Blog](https://blog.jetbrains.com/) Programming - [Feed](https://blog.jetbrains.com/feed) - English
 - ✅ [Scripting News](http://scripting.com/) Programming - [Feed](http://scripting.com/rss.xml) - English
 - ✅ [Software Defined Talk](https://feeds.fireside.fm/) Programming - [Feed](https://feeds.fireside.fm/sdt/rss) - English
 - ✅ [Stack Abuse](https://stackabuse.com/) Programming - [Feed](https://stackabuse.com/rss/) - English
-- ✅ [Stack Overflow Blog](https://stackoverflow.blog/) Programming - [Feed](https://stackoverflow.blog/feed/) - English
-- ✅ [The GitHub Blog](https://github.blog/) Programming - [Feed](https://github.blog/feed/) - English
 - ❌ [60-Second Science](http://rss.sciam.com/) Science - [Feed](http://rss.sciam.com/sciam/60secsciencepodcast)
 - ✅ [60-Second Science](http://rss.sciam.com/) Science - [Feed](http://rss.sciam.com/ScientificAmerican-Global) - English
 - ❌ [FlowingData](https://flowingdata.com/) Science - [Feed](https://flowingdata.com/feed)
@@ -11179,7 +11173,6 @@
 - ✅ [Lifehacker](https://lifehacker.com/) Tech - [Feed](https://lifehacker.com/rss) - English
 - ✅ [Mashable](http://feeds.mashable.com/) Tech - [Feed](http://feeds.mashable.com/Mashable) - English
 - ✅ [ReadWrite](https://readwrite.com/) Tech - [Feed](https://readwrite.com/feed/) - English
-- ✅ [The Keyword](https://www.blog.google/) Tech - [Feed](https://www.blog.google/rss/) - English
 - ✅ [The Next Web](https://thenextweb.com/) Tech - [Feed](https://thenextweb.com/feed/) - English
 - ✅ [The Verge](https://www.theverge.com/) Tech - [Feed](https://www.theverge.com/rss/index.xml) - English
 - ✅ [Engadget](https://www.engadget.com/) Tech - [Feed](https://www.engadget.com/rss.xml) - English
@@ -11188,7 +11181,6 @@
 - ✅ [Atlas Obscura](https://www.atlasobscura.com/) Travel - [Feed](https://www.atlasobscura.com/feeds/latest) - English
 - ✅ [UX Collective](https://uxdesign.cc/) UI - UX - [Feed](https://uxdesign.cc/feed) - English
 - ❌ [CSS-Tricks](https://css-tricks.com/) Web Development - [Feed](https://css-tricks.com/feed/)
-- ✅ [500px](https://iso.500px.com/) Photography - [Feed](https://iso.500px.com/feed/) - English
 - ✅ [Popular Mechanics](https://www.popularmechanics.com) General News - [Feed](https://www.popularmechanics.com/rss) - English
 - ✅ [Robb Report](https://www.robbreport.com) Lifestyle - [Feed](https://www.robbreport.com/feed) - English
 - ✅ [Rolling Stone](https://www.rollingstone.com) Entertainment - [Feed](https://www.rollingstone.com/feed) - English

@@ -40,5 +40,109 @@
       "https://batumi.house/en/rss.xml"
     ],
     "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "Google Developers Blog",
+    "publication_website_uri": "https://developers.googleblog.com/",
+    "feed_uris": [
+      "http://feeds.feedburner.com/GDBcode"
+    ],
+    "reason": "Company blog: Google's developer product blog, posts promote its own products and services rather than report news.",
+    "evidence_urls": [
+      "https://developers.googleblog.com/"
+    ],
+    "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "Steam",
+    "publication_website_uri": "https://store.steampowered.com/",
+    "feed_uris": [
+      "https://store.steampowered.com/feeds/news.xml"
+    ],
+    "reason": "Company blog: Valve's Steam store news feed, posts promote its own products and services rather than report news.",
+    "evidence_urls": [
+      "https://store.steampowered.com/"
+    ],
+    "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "Xbox's Major Nelson",
+    "publication_website_uri": "https://majornelson.com/",
+    "feed_uris": [
+      "https://majornelson.com/feed/"
+    ],
+    "reason": "Company blog: Xbox's official marketing blog, posts promote its own products and services rather than report news.",
+    "evidence_urls": [
+      "https://majornelson.com/"
+    ],
+    "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "JetBrains Blog",
+    "publication_website_uri": "https://blog.jetbrains.com/",
+    "feed_uris": [
+      "https://blog.jetbrains.com/feed"
+    ],
+    "reason": "Company blog: JetBrains' product blog, posts promote its own products and services rather than report news.",
+    "evidence_urls": [
+      "https://blog.jetbrains.com/"
+    ],
+    "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "Stack Overflow Blog",
+    "publication_website_uri": "https://stackoverflow.blog/",
+    "feed_uris": [
+      "https://stackoverflow.blog/feed/"
+    ],
+    "reason": "Company blog: Stack Overflow's company blog, posts promote its own products and services rather than report news.",
+    "evidence_urls": [
+      "https://stackoverflow.blog/"
+    ],
+    "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "The GitHub Blog",
+    "publication_website_uri": "https://github.blog/",
+    "feed_uris": [
+      "https://github.blog/feed/"
+    ],
+    "reason": "Company blog: GitHub's product blog, posts promote its own products and services rather than report news.",
+    "evidence_urls": [
+      "https://github.blog/"
+    ],
+    "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "The Keyword",
+    "publication_website_uri": "https://www.blog.google/",
+    "feed_uris": [
+      "https://www.blog.google/rss/"
+    ],
+    "reason": "Company blog: Google's company blog, posts promote its own products and services rather than report news.",
+    "evidence_urls": [
+      "https://www.blog.google/"
+    ],
+    "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "500px",
+    "publication_website_uri": "https://iso.500px.com/",
+    "feed_uris": [
+      "https://iso.500px.com/feed/"
+    ],
+    "reason": "Company blog: 500px's own photography blog, posts promote its own products and services rather than report news.",
+    "evidence_urls": [
+      "https://iso.500px.com/"
+    ],
+    "excluded_on": "2026-12-18"
   }
 ]
