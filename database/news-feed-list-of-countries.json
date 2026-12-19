@@ -10242,19 +10242,6 @@
   ],
   "BEN": [
     {
-      "publication_name": "Adjinakou",
-      "publication_website_uri": "http://www.journal-adjinakou-benin.info/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "http://mediaf.org/?feed=rss2&tag=charles-honvoh-adjinakou"
-        }
-      ],
-      "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "Le Matinal",
       "publication_website_uri": "https://lematinal.bj/",
       "category": "News",
@@ -11435,22 +11422,6 @@
       "publication_rss_feed_uris": [
         {
           "uri": "https://bpost.bg/feed/",
-          "gated": false,
-          "category": "News"
-        }
-      ]
-    },
-    {
-      "publication_name": "Вестник България",
-      "publication_website_uri": "https://bulgaria-weekly.com",
-      "category": "News",
-      "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ],
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://bulgaria-weekly.com/feed/",
           "gated": false,
           "category": "News"
         }
@@ -24759,22 +24730,6 @@
       ]
     },
     {
-      "publication_name": "Coup d'Oeil",
-      "publication_website_uri": "https://www.coupdoeil.info",
-      "category": "Regional News: Quebec",
-      "publication_type": "newspaper",
-      "categories": [
-        "regional_news"
-      ],
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.coupdoeil.info/feed/",
-          "gated": false,
-          "category": "Regional News: Quebec"
-        }
-      ]
-    },
-    {
       "publication_name": "Courrier Laval",
       "publication_website_uri": "https://courrierlaval.com",
       "category": "Regional News: Quebec",
@@ -31637,22 +31592,6 @@
       "publication_rss_feed_uris": [
         {
           "uri": "https://www.eluniversal.com.co/arc/outboundfeeds/rss/?outputType=xml",
-          "gated": false,
-          "category": "Regional News: Colombia"
-        }
-      ]
-    },
-    {
-      "publication_name": "La Tarde",
-      "publication_website_uri": "https://latarde.com",
-      "category": "Regional News: Colombia",
-      "publication_type": "newspaper",
-      "categories": [
-        "regional_news"
-      ],
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://latarde.com/feed/",
           "gated": false,
           "category": "Regional News: Colombia"
         }
@@ -44697,22 +44636,6 @@
       ]
     },
     {
-      "publication_name": "Ilkka",
-      "publication_website_uri": "https://ilkka.com",
-      "category": "News",
-      "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ],
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://ilkka.com/feed/",
-          "gated": false,
-          "category": "News"
-        }
-      ]
-    },
-    {
       "publication_name": "Kangasalan Sanomat",
       "publication_website_uri": "https://kangasalansanomat.fi",
       "category": "Regional News: Kangasalan",
@@ -53122,20 +53045,6 @@
       ]
     },
     {
-      "publication_name": "Bring a Trailer",
-      "publication_website_uri": "https://bringatrailer.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://bringatrailer.com/feed/",
-          "category": "Cars"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "cars"
-      ]
-    },
-    {
       "publication_name": "BBC Sport",
       "publication_website_uri": "http://feeds.bbci.co.uk/",
       "publication_rss_feed_uris": [
@@ -53743,34 +53652,6 @@
       "publication_rss_feed_uris": [
         {
           "uri": "https://www.financialsamurai.com/feed/",
-          "category": "Personal finance"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "Money Saving Mom®",
-      "publication_website_uri": "https://moneysavingmom.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://moneysavingmom.com/feed/",
-          "category": "Personal finance"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "NerdWallet",
-      "publication_website_uri": "https://www.nerdwallet.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.nerdwallet.com/blog/feed/",
           "category": "Personal finance"
         }
       ],
@@ -77026,22 +76907,6 @@
           "category": "Regional News: Les Eco"
         }
       ]
-    },
-    {
-      "publication_name": "Emarrakech",
-      "publication_website_uri": "http://www.emarrakech.info",
-      "category": "Regional News: E Marrakech",
-      "publication_type": "digital_native",
-      "categories": [
-        "regional_news"
-      ],
-      "publication_rss_feed_uris": [
-        {
-          "uri": "http://www.emarrakech.info/feed/",
-          "gated": false,
-          "category": "Regional News: E Marrakech"
-        }
-      ]
     }
   ],
   "MCO": [
@@ -90880,22 +90745,6 @@
         }
       ],
       "publication_type": "wire_agency",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "Saraiki News (سرائیکی نیوز)",
-      "publication_website_uri": "https://saraikinews.com",
-      "category": "News (Punjabi, Saraiki)",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://saraikinews.com/feed/",
-          "gated": false,
-          "category": "News (Punjabi, Saraiki)"
-        }
-      ],
-      "publication_type": "digital_native",
       "categories": [
         "general_news"
       ]
@@ -146867,21 +146716,6 @@
       ]
     },
     {
-      "publication_name": "Business Bhutan",
-      "publication_website_uri": "https://businessbhutan.bt",
-      "category": "Business",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://businessbhutan.bt/feed/",
-          "gated": false
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
       "publication_name": "Bhutan Times",
       "publication_website_uri": "https://bhutantimes.bt",
       "category": "News",
@@ -148527,21 +148361,6 @@
         }
       ],
       "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "DAC-Presse",
-      "publication_website_uri": "https://dac-presse.com",
-      "category": "News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://dac-presse.com/feed/",
-          "gated": false
-        }
-      ],
-      "publication_type": "digital_native",
       "categories": [
         "general_news"
       ]
@@ -151247,21 +151066,6 @@
         }
       ],
       "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "Canal de Moçambique",
-      "publication_website_uri": "https://canal.co.mz",
-      "category": "News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://canal.co.mz/feed/",
-          "gated": false
-        }
-      ],
-      "publication_type": "tv",
       "categories": [
         "general_news"
       ]

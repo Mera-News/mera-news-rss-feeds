@@ -144,5 +144,174 @@
       "https://iso.500px.com/"
     ],
     "excluded_on": "2026-12-18"
+  },
+  {
+    "country_code": "BEN",
+    "publication_name": "Adjinakou",
+    "publication_website_uri": "http://www.journal-adjinakou-benin.info/",
+    "feed_uris": [
+      "http://mediaf.org/?feed=rss2&tag=charles-honvoh-adjinakou"
+    ],
+    "reason": "Feed points at mediaf.org, which publishes fashion and shopping SEO articles, not Benin news.",
+    "evidence_urls": [
+      "http://mediaf.org/?feed=rss2&tag=charles-honvoh-adjinakou"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "Money Saving Mom®",
+    "publication_website_uri": "https://moneysavingmom.com/",
+    "feed_uris": [
+      "https://moneysavingmom.com/feed/"
+    ],
+    "reason": "Shopping deals blog: most stories are affiliate price drops (28 of 47 in 48h).",
+    "evidence_urls": [
+      "https://moneysavingmom.com/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "MOZ",
+    "publication_name": "Canal de Moçambique",
+    "publication_website_uri": "https://canal.co.mz",
+    "feed_uris": [
+      "https://canal.co.mz/feed/"
+    ],
+    "reason": "Feed is now casino and betting guides for Dutch players (43 of 44 stories in 48h).",
+    "evidence_urls": [
+      "https://canal.co.mz/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "Bring a Trailer",
+    "publication_website_uri": "https://bringatrailer.com/",
+    "feed_uris": [
+      "https://bringatrailer.com/feed/"
+    ],
+    "reason": "Car auction marketplace: every story is one of its own auction listings.",
+    "evidence_urls": [
+      "https://bringatrailer.com/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "GLOBAL",
+    "publication_name": "NerdWallet",
+    "publication_website_uri": "https://www.nerdwallet.com/",
+    "feed_uris": [
+      "https://www.nerdwallet.com/blog/feed/"
+    ],
+    "reason": "Personal finance company whose posts promote its own comparison products.",
+    "evidence_urls": [
+      "https://www.nerdwallet.com/blog/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "BTN",
+    "publication_name": "Business Bhutan",
+    "publication_website_uri": "https://businessbhutan.bt",
+    "feed_uris": [
+      "https://businessbhutan.bt/feed/"
+    ],
+    "reason": "Domain now publishes casino and betting promotions in Dutch and French (30 of 30 stories in 48h); no Bhutan news.",
+    "evidence_urls": [
+      "https://businessbhutan.bt/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "PAK",
+    "publication_name": "Saraiki News (سرائیکی نیوز)",
+    "publication_website_uri": "https://saraikinews.com",
+    "feed_uris": [
+      "https://saraikinews.com/feed/"
+    ],
+    "reason": "Domain now publishes casino and 1xbet promotions for UK, Canadian and French players (6 of 7 stories in 48h).",
+    "evidence_urls": [
+      "https://saraikinews.com/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "COG",
+    "publication_name": "DAC-Presse",
+    "publication_website_uri": "https://dac-presse.com",
+    "feed_uris": [
+      "https://dac-presse.com/feed/"
+    ],
+    "reason": "Publishes real-estate marketing tips and SEO filler (38 of 80 stories in 48h), not Congo news.",
+    "evidence_urls": [
+      "https://dac-presse.com/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "BGR",
+    "publication_name": "Вестник България",
+    "publication_website_uri": "https://bulgaria-weekly.com",
+    "feed_uris": [
+      "https://bulgaria-weekly.com/feed/"
+    ],
+    "reason": "Publishes product buying guides and SEO filler (mattress protectors, garage doors), not news.",
+    "evidence_urls": [
+      "https://bulgaria-weekly.com/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "CAN",
+    "publication_name": "Coup d'Oeil",
+    "publication_website_uri": "https://www.coupdoeil.info",
+    "feed_uris": [
+      "https://www.coupdoeil.info/feed/"
+    ],
+    "reason": "Coup d'Oeil's feed is its sponsored section (/publi-t/): every story is an advertorial.",
+    "evidence_urls": [
+      "https://www.coupdoeil.info/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "COL",
+    "publication_name": "La Tarde",
+    "publication_website_uri": "https://latarde.com",
+    "feed_uris": [
+      "https://latarde.com/feed/"
+    ],
+    "reason": "Domain now publishes SEO filler for businesses outside Colombia (Barcelona dog daycare, loans, travel).",
+    "evidence_urls": [
+      "https://latarde.com/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "FIN",
+    "publication_name": "Ilkka",
+    "publication_website_uri": "https://ilkka.com",
+    "feed_uris": [
+      "https://ilkka.com/feed/"
+    ],
+    "reason": "ilkka.com is the newsroom of the Ilkka marketing-tech group (Custobar, Profinder, Liana): company press releases, not the Ilkka-Pohjalainen newspaper.",
+    "evidence_urls": [
+      "https://ilkka.com/feed/"
+    ],
+    "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "MAR",
+    "publication_name": "Emarrakech",
+    "publication_website_uri": "http://www.emarrakech.info",
+    "feed_uris": [
+      "http://www.emarrakech.info/feed/"
+    ],
+    "reason": "Domain now publishes SEO pages for French removal and demolition companies, not Marrakech news.",
+    "evidence_urls": [
+      "http://www.emarrakech.info/feed/"
+    ],
+    "excluded_on": "2026-12-19"
   }
 ]

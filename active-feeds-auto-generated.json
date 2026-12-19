@@ -13552,23 +13552,6 @@
   ],
   "BEN": [
     {
-      "publication_name": "Adjinakou",
-      "publication_website_uri": "http://www.journal-adjinakou-benin.info/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "http://mediaf.org/?feed=rss2&tag=charles-honvoh-adjinakou",
-          "is_valid": true,
-          "validation_status": "valid",
-          "language_code": "fr",
-          "language_name": "French"
-        }
-      ],
-      "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "Le Matinal",
       "publication_website_uri": "https://lematinal.bj/",
       "publication_rss_feed_uris": [
@@ -13816,21 +13799,6 @@
       "publication_type": "newspaper",
       "categories": [
         "general_news"
-      ]
-    },
-    {
-      "publication_name": "Business Bhutan",
-      "publication_website_uri": "https://businessbhutan.bt",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://businessbhutan.bt/feed/",
-          "is_valid": true,
-          "validation_status": "valid"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
       ]
     },
     {
@@ -24223,24 +24191,6 @@
       ]
     },
     {
-      "publication_name": "Вестник България",
-      "publication_website_uri": "https://bulgaria-weekly.com",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://bulgaria-weekly.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "News",
-          "language_code": "bg",
-          "language_name": "Bulgarian"
-        }
-      ],
-      "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "Blagoevgrad 24",
       "publication_website_uri": "https://www.blagoevgrad24.bg",
       "publication_rss_feed_uris": [
@@ -30150,22 +30100,6 @@
       ]
     },
     {
-      "publication_name": "Coup d'Oeil",
-      "publication_website_uri": "https://www.coupdoeil.info",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.coupdoeil.info/feed/",
-          "is_valid": false,
-          "validation_status": "invalid",
-          "category": "Regional News: Quebec"
-        }
-      ],
-      "publication_type": "newspaper",
-      "categories": [
-        "regional_news"
-      ]
-    },
-    {
       "publication_name": "Courrier Laval",
       "publication_website_uri": "https://courrierlaval.com",
       "publication_rss_feed_uris": [
@@ -35967,22 +35901,6 @@
       "publication_rss_feed_uris": [
         {
           "uri": "https://www.eluniversal.com.co/arc/outboundfeeds/rss/?outputType=xml",
-          "is_valid": false,
-          "validation_status": "invalid",
-          "category": "Regional News: Colombia"
-        }
-      ],
-      "publication_type": "newspaper",
-      "categories": [
-        "regional_news"
-      ]
-    },
-    {
-      "publication_name": "La Tarde",
-      "publication_website_uri": "https://latarde.com",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://latarde.com/feed/",
           "is_valid": false,
           "validation_status": "invalid",
           "category": "Regional News: Colombia"
@@ -46276,22 +46194,6 @@
           "category": "News",
           "language_code": "fi",
           "language_name": "Finnish"
-        }
-      ],
-      "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "Ilkka",
-      "publication_website_uri": "https://ilkka.com",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://ilkka.com/feed/",
-          "is_valid": false,
-          "validation_status": "invalid",
-          "category": "News"
         }
       ],
       "publication_type": "newspaper",
@@ -83711,22 +83613,6 @@
       "categories": [
         "regional_news"
       ]
-    },
-    {
-      "publication_name": "Emarrakech",
-      "publication_website_uri": "http://www.emarrakech.info",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "http://www.emarrakech.info/feed/",
-          "is_valid": false,
-          "validation_status": "invalid",
-          "category": "Regional News: E Marrakech"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "regional_news"
-      ]
     }
   ],
   "MOZ": [
@@ -83878,23 +83764,6 @@
         }
       ],
       "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "Canal de Moçambique",
-      "publication_website_uri": "https://canal.co.mz",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://canal.co.mz/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "tv",
       "categories": [
         "general_news"
       ]
@@ -93793,22 +93662,6 @@
       ]
     },
     {
-      "publication_name": "Saraiki News (سرائیکی نیوز)",
-      "publication_website_uri": "https://saraikinews.com",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://saraikinews.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "News (Punjabi, Saraiki)"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "Awami Awaz",
       "publication_website_uri": "https://awamiawaz.pk",
       "publication_rss_feed_uris": [
@@ -99861,23 +99714,6 @@
         }
       ],
       "publication_type": "newspaper",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "DAC-Presse",
-      "publication_website_uri": "https://dac-presse.com",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://dac-presse.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "language_code": "fr",
-          "language_name": "French"
-        }
-      ],
-      "publication_type": "digital_native",
       "categories": [
         "general_news"
       ]
@@ -172047,24 +171883,6 @@
       ]
     },
     {
-      "publication_name": "Bring a Trailer",
-      "publication_website_uri": "https://bringatrailer.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://bringatrailer.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Cars",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "cars"
-      ]
-    },
-    {
       "publication_name": "BBC Sport",
       "publication_website_uri": "http://feeds.bbci.co.uk/",
       "publication_rss_feed_uris": [
@@ -172862,42 +172680,6 @@
       "publication_rss_feed_uris": [
         {
           "uri": "https://www.financialsamurai.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Personal finance",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "Money Saving Mom®",
-      "publication_website_uri": "https://moneysavingmom.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://moneysavingmom.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Personal finance",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
-      "publication_name": "NerdWallet",
-      "publication_website_uri": "https://www.nerdwallet.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://www.nerdwallet.com/blog/feed/",
           "is_valid": true,
           "validation_status": "valid",
           "category": "Personal finance",

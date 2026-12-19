@@ -1095,7 +1095,6 @@
 
 ## Benin
 
-- ✅ [Adjinakou](http://www.journal-adjinakou-benin.info/) - [Feed](http://mediaf.org/?feed=rss2&tag=charles-honvoh-adjinakou) - French
 - ✅ [Le Matinal](https://lematinal.bj/) News - [Feed](https://lematinal.bj/feed/) - French
 - ✅ [Matin Libre](https://matinlibre.com/) News - [Feed](https://matinlibre.com/feed/) - French
 - ✅ [La Nouvelle Tribune](https://lanouvelletribune.info/) News - [Feed](https://lanouvelletribune.info/feed/) - French
@@ -1117,7 +1116,6 @@
 - ❌ [Kuensel](https://kuenselonline.com) - [Feed](https://kuenselonline.com/dz/feed/posts)
 - ✅ [Bhutan Broadcasting Service (BBS)](https://www.bbs.bt) - [Feed](https://www.bbs.bt/feed/) - English
 - ❌ [The Bhutanese](https://thebhutanese.bt) - [Feed](https://thebhutanese.bt/feed/)
-- ❌ [Business Bhutan](https://businessbhutan.bt) - [Feed](https://businessbhutan.bt/feed/)
 - ❌ [Bhutan Times](https://bhutantimes.bt) - [Feed](https://bhutantimes.bt/feed/)
 - ✅ [Bhutan News Network](https://bhutannewsnetwork.com) - [Feed](https://bhutannewsnetwork.com/feed/) - English
 - ✅ [Daily Bhutan](https://www.dailybhutan.com) - [Feed](https://www.dailybhutan.com/rss) - English
@@ -1725,7 +1723,6 @@
 - ✅ [Burgas 24](https://www.burgas24.bg) News - [Feed](https://www.burgas24.bg/rss.php) - Bulgarian
 - ❌ [Banker](https://banker.bg) News - [Feed](https://banker.bg/feed/)
 - ✅ [BPost](https://bpost.bg) News - [Feed](https://bpost.bg/feed/) - Bulgarian
-- ✅ [Вестник България](https://bulgaria-weekly.com) News - [Feed](https://bulgaria-weekly.com/feed/) - Bulgarian
 - ✅ [Blagoevgrad 24](https://www.blagoevgrad24.bg) News - [Feed](https://www.blagoevgrad24.bg/rss.php) - Bulgarian
 - ✅ [Haskovo](https://haskovo.info) News - [Feed](https://haskovo.info/feed/) - Bulgarian
 - ✅ [Новини от Бургас и региона](https://www.burgasinfo.com) News - [Feed](https://www.burgasinfo.com/news/rss) - Bulgarian
@@ -2084,7 +2081,6 @@
 - ❌ [Cult MTL](https://cultmtl.com) Regional News: Quebec - [Feed](https://cultmtl.com/category/arts-life/feed/)
 - ❌ [Cult MTL](https://cultmtl.com) Regional News: Quebec - [Feed](https://cultmtl.com/feed/)
 - ❌ [The Compass](https://www.cbncompass.ca) Regional News: Newfoundland and Labrador - [Feed](https://www.cbncompass.ca/feed/)
-- ❌ [Coup d'Oeil](https://www.coupdoeil.info) Regional News: Quebec - [Feed](https://www.coupdoeil.info/feed/)
 - ✅ [Courrier Laval](https://courrierlaval.com) Regional News: Quebec - [Feed](https://courrierlaval.com/feed/) - French
 - ❌ [The Community Press](https://thecommunitypress.com) Regional News: Alberta - [Feed](https://thecommunitypress.com/feed/)
 - ✅ [Deh Cho Drum](https://yellowknifer.com) Regional News: Northwest Territories - [Feed](https://www.nnsl.com/rss) - English
@@ -2452,7 +2448,6 @@
 - ✅ [El Informador](https://www.elinformador.com.co) Regional News: Colombia - [Feed](https://www.elinformador.com.co/index.php?format=feed&type=rss) - English
 - ✅ [El Pais Vallenato](https://www.elpaisvallenato.com) Regional News: Colombia - [Feed](https://www.elpaisvallenato.com/feed/) - Spanish
 - ❌ [El Universal](https://www.eluniversal.com.co) Regional News: Colombia - [Feed](https://www.eluniversal.com.co/arc/outboundfeeds/rss/?outputType=xml)
-- ❌ [La Tarde](https://latarde.com) Regional News: Colombia - [Feed](https://latarde.com/feed/)
 - ✅ [La Voz del Cinaruco](https://lavozdelcinaruco.com) Regional News: Colombia - [Feed](https://lavozdelcinaruco.com/feed/) - Spanish
 - ❌ [Opa Noticias](https://opanoticias.com) Regional News: Colombia - [Feed](https://opanoticias.com/feed)
 - ✅ [Publimetro Colombia](https://www.publimetro.co) Regional News: Colombia - [Feed](https://www.publimetro.co/arc/outboundfeeds/rss/?outputType=xml) - Spanish
@@ -3118,7 +3113,6 @@
 - ✅ [Juvan Lehti](https://www.juvanlehti.fi) News - [Feed](https://www.juvanlehti.fi/feed/rss) - Finnish
 - ✅ [Keskilaakso](https://www.keskilaakso.fi) News - [Feed](https://www.keskilaakso.fi/feed/rss) - Finnish
 - ✅ [Keski-Häme](https://www.keski-hame.fi) News - [Feed](https://www.keski-hame.fi/feed/rss) - Finnish
-- ❌ [Ilkka](https://ilkka.com) News - [Feed](https://ilkka.com/feed/)
 - ✅ [Kangasalan Sanomat](https://kangasalansanomat.fi) Regional News: Kangasalan - [Feed](https://kangasalansanomat.fi/feed/) - Finnish
 - ✅ [Iisalmen Sanomat](https://www.iisalmensanomat.fi) News - [Feed](https://www.iisalmensanomat.fi/feed/rss) - Finnish
 - ✅ [Keski-Uusimaa](https://www.keski-uusimaa.fi) News - [Feed](https://www.keski-uusimaa.fi/feed/rss) - Finnish
@@ -5579,7 +5573,6 @@
 - ❌ [Ministère de l'Éducation Nationale, du Préscolaire et des Sports (Maroc)](https://www.men.gov.ma) Government News - [Feed](https://www.men.gov.ma/rss.xml)
 - ✅ [Le Reporter.ma](https://www.lereporter.ma) Regional News: Le Reporter - [Feed](https://www.lereporter.ma/feed/) - French
 - ✅ [Les Eco](https://leseco.ma) Regional News: Les Eco - [Feed](https://leseco.ma/feed) - French
-- ❌ [Emarrakech](http://www.emarrakech.info) Regional News: E Marrakech - [Feed](http://www.emarrakech.info/feed/)
 
 ## Mozambique
 
@@ -5592,7 +5585,6 @@
 - ❌ [Carta de Moçambique](https://cartamz.com) - [Feed](https://cartamz.com/feed/)
 - ✅ [O País](https://opais.co.mz) - [Feed](https://opais.co.mz/feed/) - Portuguese
 - ❌ [MZNews](https://mznews.co.mz) - [Feed](https://mznews.co.mz/feed/)
-- ❌ [Canal de Moçambique](https://canal.co.mz) - [Feed](https://canal.co.mz/feed/)
 - ✅ [Agência de Informação de Moçambique (AIM)](https://aimnews.org) - [Feed](https://aimnews.org/feed/) - Portuguese
 - ✅ [Jornal Domingo](https://jornaldomingo.co.mz) News - [Feed](https://jornaldomingo.co.mz/feed/) - Portuguese
 - ❌ [Evidências](https://evidencias.co.mz) News - [Feed](https://evidencias.co.mz/feed/)
@@ -6222,7 +6214,6 @@
 - ✅ [Pashto Journal](https://pashtojournal.com/) News (Pashto) - [Feed](https://pashtojournal.com/feed/) - Pashto
 - ✅ [Khabroona](https://khabroona.com/) News (Pashto) - [Feed](https://khabroona.com/feed/) - Pashto
 - ✅ [Associated Press of Pakistan (Saraiki)](https://saraiki.app.com.pk/saraiki/) News (Punjabi, Saraiki) - [Feed](https://saraiki.app.com.pk/saraiki/feed/) - skr
-- ❌ [Saraiki News (سرائیکی نیوز)](https://saraikinews.com) News (Punjabi, Saraiki) - [Feed](https://saraikinews.com/feed/)
 - ✅ [Awami Awaz](https://awamiawaz.pk) News (Sindhi) - [Feed](https://awamiawaz.pk/feed/) - Urdu
 - ✅ [Pahenji Akhbar](https://pahenjiakhbar.com) News (Sindhi) - [Feed](https://pahenjiakhbar.com/feed/) - English
 - ❌ [Sindh TV News](https://sindhtvnews.tv) News (Sindhi) - [Feed](https://sindhtvnews.tv/feed/)
@@ -6621,7 +6612,6 @@
 - ✅ [Le Journal du Congo](https://lejournalducongo.com) - [Feed](https://lejournalducongo.com/feed/) - French
 - ✅ [La Semaine Africaine](https://lasemaineafricaine.info) - [Feed](https://lasemaineafricaine.info/feed/) - French
 - ✅ [Journal de Brazza](https://journaldebrazza.com) - [Feed](https://journaldebrazza.com/feed/) - French
-- ✅ [DAC-Presse](https://dac-presse.com) - [Feed](https://dac-presse.com/feed/) - French
 - ✅ [ACI Actualité](https://aci.cg) - [Feed](https://aci.cg/feed/) - French
 - ✅ [Jeune Afrique](https://jeuneafrique.com/pays/republique-du-congo) - [Feed](https://jeuneafrique.com/pays/republique-du-congo/feed/) - French
 - ❌ [Congopage](http://www.congopage.com) Regional News: Congo Brazzaville - [Feed](http://www.congopage.com/spip.php?page=backend)
@@ -11088,7 +11078,6 @@
 - ✅ [Jalopnik](https://jalopnik.com/) Cars - [Feed](https://jalopnik.com/rss) - English
 - ✅ [Car and Driver](https://www.caranddriver.com/) Cars - [Feed](https://www.caranddriver.com/rss/all.xml/) - English
 - ✅ [The Truth About Cars](https://www.thetruthaboutcars.com/) Cars - [Feed](https://www.thetruthaboutcars.com/feed/) - English
-- ✅ [Bring a Trailer](https://bringatrailer.com/) Cars - [Feed](https://bringatrailer.com/feed/) - English
 - ✅ [BBC Sport](http://feeds.bbci.co.uk/) Cricket - [Feed](http://feeds.bbci.co.uk/sport/cricket/rss.xml) - English
 - ✅ [BBC Sport](http://feeds.bbci.co.uk/) News - [Feed](http://feeds.bbci.co.uk/news/world/rss.xml) - English
 - ✅ [BBC Sport](http://feeds.bbci.co.uk/) Science - [Feed](http://feeds.bbci.co.uk/news/science_and_environment/rss.xml) - English
@@ -11138,8 +11127,6 @@
 - ✅ [Consequence](http://consequenceofsound.net/) Music - [Feed](http://consequenceofsound.net/feed) - English
 - ✅ [Pitchfork](http://pitchfork.com/) Music - [Feed](http://pitchfork.com/rss/news) - English
 - ✅ [Financial Samurai](https://www.financialsamurai.com/) Personal finance - [Feed](https://www.financialsamurai.com/feed/) - English
-- ✅ [Money Saving Mom®](https://moneysavingmom.com/) Personal finance - [Feed](https://moneysavingmom.com/feed/) - English
-- ✅ [NerdWallet](https://www.nerdwallet.com/) Personal finance - [Feed](https://www.nerdwallet.com/blog/feed/) - English
 - ✅ [The College Investor](https://thecollegeinvestor.com/) Personal finance - [Feed](https://thecollegeinvestor.com/feed/) - English
 - ✅ [Canon Rumors](https://www.canonrumors.com/) Photography - [Feed](https://www.canonrumors.com/feed/) - English
 - ✅ [PetaPixel](https://petapixel.com/) Photography - [Feed](https://petapixel.com/feed/) - English
