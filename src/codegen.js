@@ -230,6 +230,12 @@ async function generateMarkdown() {
               ));
             }
 
+            // A language the detector does not know, stated by the publication.
+            if (pub.language) {
+              language_code = pub.language;
+              language_name = null;
+            }
+
             validatedUris.push({ ...feedObj, isValid, language_code, language_name });
 
             if (progressBars[workerIndex]) {
@@ -339,6 +345,7 @@ async function generateMarkdown() {
       if (Array.isArray(pub.categories) && pub.categories.length > 0) {
         pubEntry.categories = pub.categories;
       }
+      if (pub.language) pubEntry.language = pub.language;
 
       activePublications.push(pubEntry);
     });
