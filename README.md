@@ -387,7 +387,6 @@
 
 ## Argentina
 
-- ✅ [Noticias BA](https://banoticiascomar.wordpress.com/) Regional News: Buenos Aires - [Feed](https://banoticiascomar.wordpress.com/feed/) - Spanish
 - ✅ [Clarin](https://www.clarin.com/) - [Feed](https://www.clarin.com/rss/lo-ultimo/) - Spanish
 - ✅ [La Nacion](https://www.lanacion.com.ar/) - [Feed](https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml) - Spanish
 - ✅ [Infobae](https://www.infobae.com/) - [Feed](https://www.infobae.com/arc/outboundfeeds/rss/) - Spanish
@@ -3177,8 +3176,6 @@
 
 ## France
 
-- ✅ [Le Radar Numérique](https://leradarnumerique.blogspot.com/) Technology - [Feed](https://leradarnumerique.blogspot.com/feeds/posts/default?alt=rss) - French
-- ✅ [Le Radar Conso](https://leradarconso.blogspot.com/) Consumer News - [Feed](https://leradarconso.blogspot.com/feeds/posts/default?alt=rss) - French
 - ✅ [France 24](https://www.france24.com/fr) - [Feed](https://www.france24.com/fr/rss) - French
 - ✅ [Le Monde](https://www.lemonde.fr/fr) - [Feed](https://www.lemonde.fr/rss/une.xml) - French
 - ✅ [Le Figaro](https://www.lefigaro.fr/) - [Feed](https://www.lefigaro.fr/rss/figaro_actualites.xml) - French
@@ -5667,7 +5664,6 @@
 ## Netherlands
 
 - ✅ [news.khbarmix](https://news.khbarmix.com/) General News - [Feed](https://news.khbarmix.com/feed/) - Dutch
-- ✅ [Nederland Trends Daily](https://nederlandtrendsdaily2026.blogspot.com/) News - [Feed](https://nederlandtrendsdaily2026.blogspot.com/feeds/posts/default?alt=rss) - Dutch
 - ✅ [AT5](https://www.at5.nl/) News - [Feed](https://rss.at5.nl/rss) - Dutch
 - ✅ [AT5](https://www.at5.nl/) Background - [Feed](https://rss.at5.nl/rss/achtergrond) - Dutch
 - ✅ [AT5](https://www.at5.nl/) Culture - [Feed](https://rss.at5.nl/rss/cultuur) - Dutch
@@ -5885,7 +5881,6 @@
 
 ## Nigeria
 
-- ✅ [Sunday Okekwu Independent Research Centre](https://sundayokekwuinsurance.wordpress.com/) Insurance & Finance - [Feed](https://sundayokekwuinsurance.wordpress.com/feed/) - English
 - ✅ [Information Nigeria](http://www.informationnigeria.org/) - [Feed](http://www.informationng.com/feed) - English
 - ✅ [Nigerian Eye](https://www.nigerianeye.com/) - [Feed](http://feeds.feedburner.com/Nigerianeye) - English
 - ✅ [Legit.ng](https://www.legit.ng/) - [Feed](https://www.legit.ng/rss/all.rss) - English
@@ -6574,7 +6569,6 @@
 ## Puerto Rico
 
 - ✅ [NotiCel](http://noticel.com/) - [Feed](http://noticel.com/feed) - Spanish
-- ✅ [Noti Uno 630 AM](http://notiuno.com/) - [Feed](http://estrella51.blogspot.com/feeds/posts/default?alt=rss) - Spanish
 - ✅ [El Nuevo Dia](https://www.elnuevodia.com) News - [Feed](https://www.elnuevodia.com/arc/outboundfeeds/rss/?outputType=xml) - Spanish
 - ✅ [Primera Hora](https://www.primerahora.com) News - [Feed](https://www.primerahora.com/arc/outboundfeeds/rss/?outputType=xml) - Spanish
 - ✅ [Metro Puerto Rico](https://www.metro.pr) News - [Feed](https://www.metro.pr/arc/outboundfeeds/rss/?outputType=xml) - Spanish
@@ -6642,7 +6636,6 @@
 
 ## Romania
 
-- ✅ [Radarul Consumatorului](https://radarulconsumatorului.blogspot.com/) Consumer News - [Feed](https://radarulconsumatorului.blogspot.com/feeds/posts/default?alt=rss) - Romanian
 - ✅ [adevarul.ro](http://adevarul.ro/) - [Feed](http://adevarul.ro/rss/) - Romanian
 - ✅ [Realitatea.net](http://realitatea.net/) - [Feed](http://rss.realitatea.net/stiri.xml) - Romanian
 - ✅ [Stirile Pro TV](http://stirileprotv.ro/) - [Feed](http://rss.stirileprotv.ro/) - Romanian
@@ -7012,7 +7005,6 @@
 
 ## Serbia
 
-- ✅ [Potrošački radar](https://potrosackiradar.blogspot.com/) Consumer News - [Feed](https://potrosackiradar.blogspot.com/feeds/posts/default?alt=rss) - Serbian
 - ✅ [Blic](http://blic.rs/) - [Feed](http://www.blic.rs/rss/danasnje-vesti) - Bosnian
 - ✅ [Kurir](http://kurir-info.rs/) - [Feed](http://www.kurir-info.rs/rss/zabava/) - Bosnian
 - ✅ [Novosti](http://novosti.rs/) - [Feed](http://www.novosti.rs/rss/rss-vesti) - Bosnian
@@ -8581,7 +8573,6 @@
 - ❌ [Daily News](https://dailynews.co.tz/) News - [Feed](https://dailynews.co.tz/feed/)
 - ✅ [HabariLeo](https://www.habarileo.co.tz/) News - [Feed](https://www.habarileo.co.tz/feed) - English
 - ✅ [Global Publishers](https://globalpublishers.co.tz/) News - [Feed](https://globalpublishers.co.tz/feed/) - English
-- ✅ [Michuzi Blog](https://issamichuzi.blogspot.com/) News - [Feed](https://issamichuzi.blogspot.com/feeds/posts/default) - Swahili
 - ❌ [JamiiForums](https://www.jamiiforums.com/) News - [Feed](https://www.jamiiforums.com/forums/-/index.rss)
 - ✅ [The Tanzania Times](https://tanzaniatimes.net/) News - [Feed](https://tanzaniatimes.net/feed/) - English
 - ❌ [Business Times](https://businesstimes.co.tz/) News - [Feed](https://businesstimes.co.tz/feed/)

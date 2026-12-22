@@ -1797,24 +1797,6 @@
   ],
   "ARG": [
     {
-      "publication_name": "Noticias BA",
-      "publication_website_uri": "https://banoticiascomar.wordpress.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://banoticiascomar.wordpress.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Regional News: Buenos Aires",
-          "language_code": "es",
-          "language_name": "Spanish"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "regional_news"
-      ]
-    },
-    {
       "publication_name": "Clarin",
       "publication_website_uri": "https://www.clarin.com/",
       "publication_rss_feed_uris": [
@@ -47288,42 +47270,6 @@
   ],
   "FRA": [
     {
-      "publication_name": "Le Radar Numérique",
-      "publication_website_uri": "https://leradarnumerique.blogspot.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://leradarnumerique.blogspot.com/feeds/posts/default?alt=rss",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Technology",
-          "language_code": "fr",
-          "language_name": "French"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
-    {
-      "publication_name": "Le Radar Conso",
-      "publication_website_uri": "https://leradarconso.blogspot.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://leradarconso.blogspot.com/feeds/posts/default?alt=rss",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Consumer News",
-          "language_code": "fr",
-          "language_name": "French"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
       "publication_name": "France 24",
       "publication_website_uri": "https://www.france24.com/fr",
       "publication_rss_feed_uris": [
@@ -84956,24 +84902,6 @@
       ]
     },
     {
-      "publication_name": "Nederland Trends Daily",
-      "publication_website_uri": "https://nederlandtrendsdaily2026.blogspot.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://nederlandtrendsdaily2026.blogspot.com/feeds/posts/default?alt=rss",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "News",
-          "language_code": "nl",
-          "language_name": "Dutch"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "AT5",
       "publication_website_uri": "https://www.at5.nl/",
       "publication_rss_feed_uris": [
@@ -88398,24 +88326,6 @@
     }
   ],
   "NGA": [
-    {
-      "publication_name": "Sunday Okekwu Independent Research Centre",
-      "publication_website_uri": "https://sundayokekwuinsurance.wordpress.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://sundayokekwuinsurance.wordpress.com/feed/",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Insurance & Finance",
-          "language_code": "en",
-          "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
     {
       "publication_name": "Information Nigeria",
       "publication_website_uri": "http://www.informationnigeria.org/",
@@ -99290,23 +99200,6 @@
       ]
     },
     {
-      "publication_name": "Noti Uno 630 AM",
-      "publication_website_uri": "http://notiuno.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "http://estrella51.blogspot.com/feeds/posts/default?alt=rss",
-          "is_valid": true,
-          "validation_status": "valid",
-          "language_code": "es",
-          "language_name": "Spanish"
-        }
-      ],
-      "publication_type": "radio",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "El Nuevo Dia",
       "publication_website_uri": "https://www.elnuevodia.com",
       "publication_rss_feed_uris": [
@@ -100092,24 +99985,6 @@
     }
   ],
   "ROU": [
-    {
-      "publication_name": "Radarul Consumatorului",
-      "publication_website_uri": "https://radarulconsumatorului.blogspot.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://radarulconsumatorului.blogspot.com/feeds/posts/default?alt=rss",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Consumer News",
-          "language_code": "ro",
-          "language_name": "Romanian"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
     {
       "publication_name": "adevarul.ro",
       "publication_website_uri": "http://adevarul.ro/",
@@ -105732,24 +105607,6 @@
     }
   ],
   "SRB": [
-    {
-      "publication_name": "Potrošački radar",
-      "publication_website_uri": "https://potrosackiradar.blogspot.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://potrosackiradar.blogspot.com/feeds/posts/default?alt=rss",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "Consumer News",
-          "language_code": "sr",
-          "language_name": "Serbian"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
     {
       "publication_name": "Blic",
       "publication_website_uri": "http://blic.rs/",
@@ -130431,24 +130288,6 @@
           "category": "News",
           "language_code": "en",
           "language_name": "English"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "Michuzi Blog",
-      "publication_website_uri": "https://issamichuzi.blogspot.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://issamichuzi.blogspot.com/feeds/posts/default",
-          "is_valid": true,
-          "validation_status": "valid",
-          "category": "News",
-          "language_code": "sw",
-          "language_name": "Swahili"
         }
       ],
       "publication_type": "digital_native",

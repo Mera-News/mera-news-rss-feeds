@@ -727,22 +727,6 @@
   ],
   "ARG": [
     {
-      "publication_name": "Noticias BA",
-      "publication_website_uri": "https://banoticiascomar.wordpress.com/",
-      "category": "Regional News: Buenos Aires",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://banoticiascomar.wordpress.com/feed/",
-          "gated": false,
-          "category": "Regional News: Buenos Aires"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "regional_news"
-      ]
-    },
-    {
       "publication_name": "Clarin",
       "publication_website_uri": "https://www.clarin.com/",
       "publication_rss_feed_uris": [
@@ -45598,38 +45582,6 @@
   ],
   "FRA": [
     {
-      "publication_name": "Le Radar Numérique",
-      "publication_website_uri": "https://leradarnumerique.blogspot.com/",
-      "category": "Technology",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://leradarnumerique.blogspot.com/feeds/posts/default?alt=rss",
-          "gated": false,
-          "category": "Technology"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "science_tech"
-      ]
-    },
-    {
-      "publication_name": "Le Radar Conso",
-      "publication_website_uri": "https://leradarconso.blogspot.com/",
-      "category": "Consumer News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://leradarconso.blogspot.com/feeds/posts/default?alt=rss",
-          "gated": false,
-          "category": "Consumer News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
       "publication_name": "France 24",
       "publication_website_uri": "https://www.france24.com/fr",
       "publication_rss_feed_uris": [
@@ -82805,22 +82757,6 @@
   ],
   "NGA": [
     {
-      "publication_name": "Sunday Okekwu Independent Research Centre",
-      "publication_website_uri": "https://sundayokekwuinsurance.wordpress.com/",
-      "category": "Insurance & Finance",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://sundayokekwuinsurance.wordpress.com/feed/",
-          "gated": false,
-          "category": "Insurance & Finance"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
-    {
       "publication_name": "Information Nigeria",
       "publication_website_uri": "http://www.informationnigeria.org/",
       "publication_rss_feed_uris": [
@@ -85181,22 +85117,6 @@
           "uri": "https://news.khbarmix.com/feed/",
           "gated": false,
           "category": "General News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "Nederland Trends Daily",
-      "publication_website_uri": "https://nederlandtrendsdaily2026.blogspot.com/",
-      "category": "News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://nederlandtrendsdaily2026.blogspot.com/feeds/posts/default?alt=rss",
-          "gated": false,
-          "category": "News"
         }
       ],
       "publication_type": "digital_native",
@@ -94490,19 +94410,6 @@
       ]
     },
     {
-      "publication_name": "Noti Uno 630 AM",
-      "publication_website_uri": "http://notiuno.com/",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "http://estrella51.blogspot.com/feeds/posts/default?alt=rss"
-        }
-      ],
-      "publication_type": "radio",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
       "publication_name": "El Nuevo Dia",
       "publication_website_uri": "https://www.elnuevodia.com",
       "category": "News",
@@ -95671,22 +95578,6 @@
     }
   ],
   "ROU": [
-    {
-      "publication_name": "Radarul Consumatorului",
-      "publication_website_uri": "https://radarulconsumatorului.blogspot.com/",
-      "category": "Consumer News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://radarulconsumatorului.blogspot.com/feeds/posts/default?alt=rss",
-          "gated": false,
-          "category": "Consumer News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
     {
       "publication_name": "adevarul.ro",
       "publication_website_uri": "http://adevarul.ro/",
@@ -100845,22 +100736,6 @@
     }
   ],
   "SRB": [
-    {
-      "publication_name": "Potrošački radar",
-      "publication_website_uri": "https://potrosackiradar.blogspot.com/",
-      "category": "Consumer News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://potrosackiradar.blogspot.com/feeds/posts/default?alt=rss",
-          "gated": false,
-          "category": "Consumer News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "business"
-      ]
-    },
     {
       "publication_name": "Blic",
       "publication_website_uri": "http://blic.rs/",
@@ -154459,22 +154334,6 @@
       "publication_rss_feed_uris": [
         {
           "uri": "https://globalpublishers.co.tz/feed/",
-          "gated": false,
-          "category": "News"
-        }
-      ],
-      "publication_type": "digital_native",
-      "categories": [
-        "general_news"
-      ]
-    },
-    {
-      "publication_name": "Michuzi Blog",
-      "publication_website_uri": "https://issamichuzi.blogspot.com/",
-      "category": "News",
-      "publication_rss_feed_uris": [
-        {
-          "uri": "https://issamichuzi.blogspot.com/feeds/posts/default",
           "gated": false,
           "category": "News"
         }

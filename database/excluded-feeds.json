@@ -313,5 +313,122 @@
       "http://www.emarrakech.info/feed/"
     ],
     "excluded_on": "2026-12-19"
+  },
+  {
+    "country_code": "ARG",
+    "publication_name": "Noticias BA",
+    "publication_website_uri": "https://banoticiascomar.wordpress.com/",
+    "feed_uris": [
+      "https://banoticiascomar.wordpress.com/feed/"
+    ],
+    "reason": "Hosted on wordpress.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed.",
+    "evidence_urls": [
+      "https://banoticiascomar.wordpress.com/feed/"
+    ],
+    "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "FRA",
+    "publication_name": "Le Radar Numérique",
+    "publication_website_uri": "https://leradarnumerique.blogspot.com/",
+    "feed_uris": [
+      "https://leradarnumerique.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "reason": "Hosted on blogspot.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed.",
+    "evidence_urls": [
+      "https://leradarnumerique.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "FRA",
+    "publication_name": "Le Radar Conso",
+    "publication_website_uri": "https://leradarconso.blogspot.com/",
+    "feed_uris": [
+      "https://leradarconso.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "reason": "Hosted on blogspot.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed.",
+    "evidence_urls": [
+      "https://leradarconso.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "NGA",
+    "publication_name": "Sunday Okekwu Independent Research Centre",
+    "publication_website_uri": "https://sundayokekwuinsurance.wordpress.com/",
+    "feed_uris": [
+      "https://sundayokekwuinsurance.wordpress.com/feed/"
+    ],
+    "reason": "Hosted on wordpress.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed.",
+    "evidence_urls": [
+      "https://sundayokekwuinsurance.wordpress.com/feed/"
+    ],
+    "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "NLD",
+    "publication_name": "Nederland Trends Daily",
+    "publication_website_uri": "https://nederlandtrendsdaily2026.blogspot.com/",
+    "feed_uris": [
+      "https://nederlandtrendsdaily2026.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "reason": "Hosted on blogspot.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed.",
+    "evidence_urls": [
+      "https://nederlandtrendsdaily2026.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "PRI",
+    "publication_name": "Estrella 51",
+    "publication_website_uri": "http://estrella51.blogspot.com/",
+    "feed_uris": [
+      "http://estrella51.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "reason": "Hosted on blogspot.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed. It was listed under the name Noti Uno 630 AM, but it is a personal opinion blog, not that radio station's feed.",
+    "evidence_urls": [
+      "http://estrella51.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "ROU",
+    "publication_name": "Radarul Consumatorului",
+    "publication_website_uri": "https://radarulconsumatorului.blogspot.com/",
+    "feed_uris": [
+      "https://radarulconsumatorului.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "reason": "Hosted on blogspot.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed.",
+    "evidence_urls": [
+      "https://radarulconsumatorului.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "SRB",
+    "publication_name": "Potrošački radar",
+    "publication_website_uri": "https://potrosackiradar.blogspot.com/",
+    "feed_uris": [
+      "https://potrosackiradar.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "reason": "Hosted on blogspot.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed.",
+    "evidence_urls": [
+      "https://potrosackiradar.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "TZA",
+    "publication_name": "Michuzi Blog",
+    "publication_website_uri": "https://issamichuzi.blogspot.com/",
+    "feed_uris": [
+      "https://issamichuzi.blogspot.com/feeds/posts/default"
+    ],
+    "reason": "Hosted on blogspot.com, not on its own website. Every publication needs its own website; free blog hosts and social media are not listed.",
+    "evidence_urls": [
+      "https://issamichuzi.blogspot.com/feeds/posts/default"
+    ],
+    "excluded_on": "2026-12-22"
   }
 ]
