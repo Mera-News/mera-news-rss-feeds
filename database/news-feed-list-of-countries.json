@@ -727,6 +727,22 @@
   ],
   "ARG": [
     {
+      "publication_name": "Noticias BA",
+      "publication_website_uri": "https://banoticiascomar.wordpress.com/",
+      "category": "Regional News: Buenos Aires",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://banoticiascomar.wordpress.com/feed/",
+          "gated": false,
+          "category": "Regional News: Buenos Aires"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
+    {
       "publication_name": "Clarin",
       "publication_website_uri": "https://www.clarin.com/",
       "publication_rss_feed_uris": [
@@ -45582,6 +45598,38 @@
   ],
   "FRA": [
     {
+      "publication_name": "Le Radar Numérique",
+      "publication_website_uri": "https://leradarnumerique.blogspot.com/",
+      "category": "Technology",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://leradarnumerique.blogspot.com/feeds/posts/default?alt=rss",
+          "gated": false,
+          "category": "Technology"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "science_tech"
+      ]
+    },
+    {
+      "publication_name": "Le Radar Conso",
+      "publication_website_uri": "https://leradarconso.blogspot.com/",
+      "category": "Consumer News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://leradarconso.blogspot.com/feeds/posts/default?alt=rss",
+          "gated": false,
+          "category": "Consumer News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "publication_name": "France 24",
       "publication_website_uri": "https://www.france24.com/fr",
       "publication_rss_feed_uris": [
@@ -52180,6 +52228,97 @@
   ],
   "GLOBAL": [
     {
+      "publication_name": "Dispatch Times",
+      "publication_website_uri": "https://dispatchtimes.com/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://dispatchtimes.com/feed/",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
+      "publication_name": "COINMAG",
+      "publication_website_uri": "https://coinmag.org/",
+      "category": "Finance",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://coinmag.org/feed.xml",
+          "gated": false,
+          "category": "Finance"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
+      "publication_name": "Atlas on Record",
+      "publication_website_uri": "https://atlasonrecord.com/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://atlasonrecord.com/feed.xml",
+          "gated": false,
+          "category": "General News"
+        },
+        {
+          "uri": "https://atlasonrecord.com/es/feed.xml",
+          "gated": false,
+          "category": "General News"
+        },
+        {
+          "uri": "https://atlasonrecord.com/pt-br/feed.xml",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
+      "publication_name": "The Western Outlook",
+      "publication_website_uri": "https://thewesternoutlook.com/",
+      "category": "News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://thewesternoutlook.com/rss.xml",
+          "gated": false,
+          "category": "News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news",
+        "religion"
+      ]
+    },
+    {
+      "publication_name": "The Wright Brothers News",
+      "publication_website_uri": "https://thewrightbrothers.blog/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://thewrightbrothers.blog/feed",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "PrivNews",
       "publication_website_uri": "https://www.privnews.com/en/",
       "category": "Technology",
@@ -56003,6 +56142,22 @@
     }
   ],
   "HRV": [
+    {
+      "publication_name": "MojGrad.net",
+      "publication_website_uri": "https://mojgrad.net/",
+      "category": "Regional News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://mojgrad.net/rss.xml",
+          "gated": false,
+          "category": "Regional News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
     {
       "publication_name": "24sata.hr",
       "publication_website_uri": "http://24sata.hr/",
@@ -66796,6 +66951,22 @@
   ],
   "ITA": [
     {
+      "publication_name": "Tutta La Tecnologia",
+      "publication_website_uri": "https://www.tuttalatecnologia.it/",
+      "category": "Technology",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.tuttalatecnologia.it/feed/",
+          "gated": false,
+          "category": "Technology"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "science_tech"
+      ]
+    },
+    {
       "publication_name": "La Repubblica",
       "publication_website_uri": "http://repubblica.it/",
       "publication_rss_feed_uris": [
@@ -70828,6 +70999,22 @@
     }
   ],
   "KEN": [
+    {
+      "publication_name": "KUDOSNEWS",
+      "publication_website_uri": "https://kudosnews.co.ke/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://kudosnews.co.ke/rss.php",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
     {
       "publication_name": "Standard Media",
       "publication_website_uri": "http://www.standardmedia.co.ke/",
@@ -84986,6 +85173,22 @@
   ],
   "NLD": [
     {
+      "publication_name": "news.khbarmix",
+      "publication_website_uri": "https://news.khbarmix.com/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://news.khbarmix.com/feed/",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "Nederland Trends Daily",
       "publication_website_uri": "https://nederlandtrendsdaily2026.blogspot.com/",
       "category": "News",
@@ -90213,6 +90416,22 @@
     }
   ],
   "PAK": [
+    {
+      "publication_name": "Lead Pakistan",
+      "publication_website_uri": "https://leadpakistan.com/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://leadpakistan.com/rss.xml",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
     {
       "publication_name": "Daily Express",
       "publication_website_uri": "http://express.com.pk/",
@@ -95453,6 +95672,22 @@
   ],
   "ROU": [
     {
+      "publication_name": "Radarul Consumatorului",
+      "publication_website_uri": "https://radarulconsumatorului.blogspot.com/",
+      "category": "Consumer News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://radarulconsumatorului.blogspot.com/feeds/posts/default?alt=rss",
+          "gated": false,
+          "category": "Consumer News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "publication_name": "adevarul.ro",
       "publication_website_uri": "http://adevarul.ro/",
       "publication_rss_feed_uris": [
@@ -100610,6 +100845,22 @@
     }
   ],
   "SRB": [
+    {
+      "publication_name": "Potrošački radar",
+      "publication_website_uri": "https://potrosackiradar.blogspot.com/",
+      "category": "Consumer News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://potrosackiradar.blogspot.com/feeds/posts/default?alt=rss",
+          "gated": false,
+          "category": "Consumer News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
     {
       "publication_name": "Blic",
       "publication_website_uri": "http://blic.rs/",
@@ -109002,6 +109253,54 @@
     }
   ],
   "USA": [
+    {
+      "publication_name": "The Orange County Sentinel",
+      "publication_website_uri": "https://ocsentinel.org/",
+      "category": "Regional News: California",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://ocsentinel.org/rss.xml",
+          "gated": false,
+          "category": "Regional News: California"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
+    {
+      "publication_name": "FantasyDailies",
+      "publication_website_uri": "https://fantasydailies.com/",
+      "category": "Sports",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://fantasydailies.com/newsfeed.xml",
+          "gated": false,
+          "category": "Sports"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "publication_name": "Firsthand Wire",
+      "publication_website_uri": "https://firsthandwire.com/",
+      "category": "General News",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://firsthandwire.com/rss.xml",
+          "gated": false,
+          "category": "General News"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
     {
       "publication_name": "HeadlinesXtra",
       "publication_website_uri": "https://headlinesxtra.com/",

@@ -387,6 +387,7 @@
 
 ## Argentina
 
+- ✅ [Noticias BA](https://banoticiascomar.wordpress.com/) Regional News: Buenos Aires - [Feed](https://banoticiascomar.wordpress.com/feed/) - Spanish
 - ✅ [Clarin](https://www.clarin.com/) - [Feed](https://www.clarin.com/rss/lo-ultimo/) - Spanish
 - ✅ [La Nacion](https://www.lanacion.com.ar/) - [Feed](https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml) - Spanish
 - ✅ [Infobae](https://www.infobae.com/) - [Feed](https://www.infobae.com/arc/outboundfeeds/rss/) - Spanish
@@ -2524,6 +2525,7 @@
 
 ## Croatia
 
+- ✅ [MojGrad.net](https://mojgrad.net/) Regional News - [Feed](https://mojgrad.net/rss.xml) - Croatian
 - ✅ [24sata.hr](http://24sata.hr/) - [Feed](http://www.24sata.hr/feeds/news.xml) - Croatian
 - ✅ [tportal.hr](http://tportal.hr/) - [Feed](http://www.tportal.hr/rss/naslovnicarss.xml) - Croatian
 - ✅ [Dnevnik.hr](http://dnevnik.hr/) - [Feed](http://rss.dnevnik.hr/index.rss) - Croatian
@@ -3175,6 +3177,8 @@
 
 ## France
 
+- ✅ [Le Radar Numérique](https://leradarnumerique.blogspot.com/) Technology - [Feed](https://leradarnumerique.blogspot.com/feeds/posts/default?alt=rss) - French
+- ✅ [Le Radar Conso](https://leradarconso.blogspot.com/) Consumer News - [Feed](https://leradarconso.blogspot.com/feeds/posts/default?alt=rss) - French
 - ✅ [France 24](https://www.france24.com/fr) - [Feed](https://www.france24.com/fr/rss) - French
 - ✅ [Le Monde](https://www.lemonde.fr/fr) - [Feed](https://www.lemonde.fr/rss/une.xml) - French
 - ✅ [Le Figaro](https://www.lefigaro.fr/) - [Feed](https://www.lefigaro.fr/rss/figaro_actualites.xml) - French
@@ -4494,6 +4498,7 @@
 
 ## Italy
 
+- ✅ [Tutta La Tecnologia](https://www.tuttalatecnologia.it/) Technology - [Feed](https://www.tuttalatecnologia.it/feed/) - Italian
 - ✅ [La Repubblica](http://repubblica.it/) - [Feed](http://www.repubblica.it/rss/homepage/rss2.0.xml) - Italian
 - ✅ [ANSA.it](http://ansa.it/) - [Feed](http://www.ansa.it/english/english_rss.xml) - Italian
 - ✅ [TGcom24](http://tgcom24.mediaset.it/) - [Feed](http://www.tgcom24.mediaset.it/rss/homepage.xml) - Italian
@@ -4775,6 +4780,7 @@
 
 ## Kenya
 
+- ✅ [KUDOSNEWS](https://kudosnews.co.ke/) General News - [Feed](https://kudosnews.co.ke/rss.php) - English
 - ✅ [Standard Media](http://www.standardmedia.co.ke/) - [Feed](http://www.standardmedia.co.ke/rss/business.php) - English
 - ✅ [Nairobi Wire](http://www.nairobiwire.com/) - [Feed](http://nairobiwire.com/feed) - English
 - ✅ [The Standard](https://www.standardmedia.co.ke/) News - [Feed](https://www.standardmedia.co.ke/rss/headlines.php) - English
@@ -5660,6 +5666,7 @@
 
 ## Netherlands
 
+- ✅ [news.khbarmix](https://news.khbarmix.com/) General News - [Feed](https://news.khbarmix.com/feed/) - Dutch
 - ✅ [Nederland Trends Daily](https://nederlandtrendsdaily2026.blogspot.com/) News - [Feed](https://nederlandtrendsdaily2026.blogspot.com/feeds/posts/default?alt=rss) - Dutch
 - ✅ [AT5](https://www.at5.nl/) News - [Feed](https://rss.at5.nl/rss) - Dutch
 - ✅ [AT5](https://www.at5.nl/) Background - [Feed](https://rss.at5.nl/rss/achtergrond) - Dutch
@@ -6179,6 +6186,7 @@
 
 ## Pakistan
 
+- ✅ [Lead Pakistan](https://leadpakistan.com/) General News - [Feed](https://leadpakistan.com/rss.xml) - English
 - ✅ [Daily Express](http://express.com.pk/) - [Feed](http://feeds.feedburner.com/daily-express-news-showbiz) - English
 - ✅ [Daily Times](http://dailytimes.com.pk/) - [Feed](http://www.dailytimes.com.pk/rss_feeds) - English
 - ✅ [The Express Tribune](https://tribune.com.pk/) - [Feed](https://tribune.com.pk/feed/home) - English
@@ -6634,6 +6642,7 @@
 
 ## Romania
 
+- ✅ [Radarul Consumatorului](https://radarulconsumatorului.blogspot.com/) Consumer News - [Feed](https://radarulconsumatorului.blogspot.com/feeds/posts/default?alt=rss) - Romanian
 - ✅ [adevarul.ro](http://adevarul.ro/) - [Feed](http://adevarul.ro/rss/) - Romanian
 - ✅ [Realitatea.net](http://realitatea.net/) - [Feed](http://rss.realitatea.net/stiri.xml) - Romanian
 - ✅ [Stirile Pro TV](http://stirileprotv.ro/) - [Feed](http://rss.stirileprotv.ro/) - Romanian
@@ -7003,6 +7012,7 @@
 
 ## Serbia
 
+- ✅ [Potrošački radar](https://potrosackiradar.blogspot.com/) Consumer News - [Feed](https://potrosackiradar.blogspot.com/feeds/posts/default?alt=rss) - Serbian
 - ✅ [Blic](http://blic.rs/) - [Feed](http://www.blic.rs/rss/danasnje-vesti) - Bosnian
 - ✅ [Kurir](http://kurir-info.rs/) - [Feed](http://www.kurir-info.rs/rss/zabava/) - Bosnian
 - ✅ [Novosti](http://novosti.rs/) - [Feed](http://www.novosti.rs/rss/rss-vesti) - Bosnian
@@ -8589,6 +8599,9 @@
 
 ## United States of America
 
+- ✅ [The Orange County Sentinel](https://ocsentinel.org/) Regional News: California - [Feed](https://ocsentinel.org/rss.xml) - English
+- ✅ [FantasyDailies](https://fantasydailies.com/) Sports - [Feed](https://fantasydailies.com/newsfeed.xml) - English
+- ✅ [Firsthand Wire](https://firsthandwire.com/) General News - [Feed](https://firsthandwire.com/rss.xml) - English
 - ✅ [HeadlinesXtra](https://headlinesxtra.com/) General News - [Feed](https://headlinesxtra.com/feed/) - English
 - ✅ [The Free Financial Advisor](https://www.thefreefinancialadvisor.com/) Personal Finance - [Feed](https://www.thefreefinancialadvisor.com/feed/) - English
 - ✅ [Everybody Loves Your Money](https://www.everybodylovesyourmoney.com/) Personal Finance - [Feed](https://www.everybodylovesyourmoney.com/feed) - English
@@ -11015,6 +11028,13 @@
 
 ## Global
 
+- ✅ [Dispatch Times](https://dispatchtimes.com/) General News - [Feed](https://dispatchtimes.com/feed/) - English
+- ✅ [COINMAG](https://coinmag.org/) Finance - [Feed](https://coinmag.org/feed.xml) - English
+- ✅ [Atlas on Record](https://atlasonrecord.com/) General News - [Feed](https://atlasonrecord.com/feed.xml) - English
+- ✅ [Atlas on Record](https://atlasonrecord.com/) General News - [Feed](https://atlasonrecord.com/es/feed.xml) - Spanish
+- ✅ [Atlas on Record](https://atlasonrecord.com/) General News - [Feed](https://atlasonrecord.com/pt-br/feed.xml) - Portuguese
+- ✅ [The Western Outlook](https://thewesternoutlook.com/) News - [Feed](https://thewesternoutlook.com/rss.xml) - English
+- ✅ [The Wright Brothers News](https://thewrightbrothers.blog/) General News - [Feed](https://thewrightbrothers.blog/feed) - English
 - ✅ [PrivNews](https://www.privnews.com/en/) Technology - [Feed](https://www.privnews.com/en/feed/) - English
 - ✅ [The Kora Ledger](https://thekoraledger.com/) Business - [Feed](https://thekoraledger.com/feed.xml) - English
 - ✅ [Future Feed](https://www.futurefeed.to/) Technology - [Feed](https://www.futurefeed.to/rss.xml) - English

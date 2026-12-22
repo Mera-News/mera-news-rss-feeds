@@ -1797,6 +1797,24 @@
   ],
   "ARG": [
     {
+      "publication_name": "Noticias BA",
+      "publication_website_uri": "https://banoticiascomar.wordpress.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://banoticiascomar.wordpress.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Regional News: Buenos Aires",
+          "language_code": "es",
+          "language_name": "Spanish"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
+    {
       "publication_name": "Clarin",
       "publication_website_uri": "https://www.clarin.com/",
       "publication_rss_feed_uris": [
@@ -36930,6 +36948,24 @@
   ],
   "HRV": [
     {
+      "publication_name": "MojGrad.net",
+      "publication_website_uri": "https://mojgrad.net/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://mojgrad.net/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Regional News",
+          "language_code": "hr",
+          "language_name": "Croatian"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
+    {
       "publication_name": "24sata.hr",
       "publication_website_uri": "http://24sata.hr/",
       "publication_rss_feed_uris": [
@@ -47251,6 +47287,42 @@
     }
   ],
   "FRA": [
+    {
+      "publication_name": "Le Radar Numérique",
+      "publication_website_uri": "https://leradarnumerique.blogspot.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://leradarnumerique.blogspot.com/feeds/posts/default?alt=rss",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Technology",
+          "language_code": "fr",
+          "language_name": "French"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "science_tech"
+      ]
+    },
+    {
+      "publication_name": "Le Radar Conso",
+      "publication_website_uri": "https://leradarconso.blogspot.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://leradarconso.blogspot.com/feeds/posts/default?alt=rss",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Consumer News",
+          "language_code": "fr",
+          "language_name": "French"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
     {
       "publication_name": "France 24",
       "publication_website_uri": "https://www.france24.com/fr",
@@ -67406,6 +67478,24 @@
   ],
   "ITA": [
     {
+      "publication_name": "Tutta La Tecnologia",
+      "publication_website_uri": "https://www.tuttalatecnologia.it/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://www.tuttalatecnologia.it/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Technology",
+          "language_code": "it",
+          "language_name": "Italian"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "science_tech"
+      ]
+    },
+    {
       "publication_name": "La Repubblica",
       "publication_website_uri": "http://repubblica.it/",
       "publication_rss_feed_uris": [
@@ -71912,6 +72002,24 @@
     }
   ],
   "KEN": [
+    {
+      "publication_name": "KUDOSNEWS",
+      "publication_website_uri": "https://kudosnews.co.ke/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://kudosnews.co.ke/rss.php",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
     {
       "publication_name": "Standard Media",
       "publication_website_uri": "http://www.standardmedia.co.ke/",
@@ -84830,6 +84938,24 @@
   ],
   "NLD": [
     {
+      "publication_name": "news.khbarmix",
+      "publication_website_uri": "https://news.khbarmix.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://news.khbarmix.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "nl",
+          "language_name": "Dutch"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "Nederland Trends Daily",
       "publication_website_uri": "https://nederlandtrendsdaily2026.blogspot.com/",
       "publication_rss_feed_uris": [
@@ -93042,6 +93168,24 @@
   ],
   "PAK": [
     {
+      "publication_name": "Lead Pakistan",
+      "publication_website_uri": "https://leadpakistan.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://leadpakistan.com/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
       "publication_name": "Daily Express",
       "publication_website_uri": "http://express.com.pk/",
       "publication_rss_feed_uris": [
@@ -99949,6 +100093,24 @@
   ],
   "ROU": [
     {
+      "publication_name": "Radarul Consumatorului",
+      "publication_website_uri": "https://radarulconsumatorului.blogspot.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://radarulconsumatorului.blogspot.com/feeds/posts/default?alt=rss",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Consumer News",
+          "language_code": "ro",
+          "language_name": "Romanian"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "publication_name": "adevarul.ro",
       "publication_website_uri": "http://adevarul.ro/",
       "publication_rss_feed_uris": [
@@ -105570,6 +105732,24 @@
     }
   ],
   "SRB": [
+    {
+      "publication_name": "Potrošački radar",
+      "publication_website_uri": "https://potrosackiradar.blogspot.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://potrosackiradar.blogspot.com/feeds/posts/default?alt=rss",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Consumer News",
+          "language_code": "sr",
+          "language_name": "Serbian"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
     {
       "publication_name": "Blic",
       "publication_website_uri": "http://blic.rs/",
@@ -130525,6 +130705,60 @@
     }
   ],
   "USA": [
+    {
+      "publication_name": "The Orange County Sentinel",
+      "publication_website_uri": "https://ocsentinel.org/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://ocsentinel.org/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Regional News: California",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "regional_news"
+      ]
+    },
+    {
+      "publication_name": "FantasyDailies",
+      "publication_website_uri": "https://fantasydailies.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://fantasydailies.com/newsfeed.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Sports",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "publication_name": "Firsthand Wire",
+      "publication_website_uri": "https://firsthandwire.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://firsthandwire.com/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
     {
       "publication_name": "HeadlinesXtra",
       "publication_website_uri": "https://headlinesxtra.com/",
@@ -170801,6 +171035,113 @@
     }
   ],
   "GLOBAL": [
+    {
+      "publication_name": "Dispatch Times",
+      "publication_website_uri": "https://dispatchtimes.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://dispatchtimes.com/feed/",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
+      "publication_name": "COINMAG",
+      "publication_website_uri": "https://coinmag.org/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://coinmag.org/feed.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "Finance",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
+      "publication_name": "Atlas on Record",
+      "publication_website_uri": "https://atlasonrecord.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://atlasonrecord.com/feed.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "en",
+          "language_name": "English"
+        },
+        {
+          "uri": "https://atlasonrecord.com/es/feed.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "es",
+          "language_name": "Spanish"
+        },
+        {
+          "uri": "https://atlasonrecord.com/pt-br/feed.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "pt",
+          "language_name": "Portuguese"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
+    {
+      "publication_name": "The Western Outlook",
+      "publication_website_uri": "https://thewesternoutlook.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://thewesternoutlook.com/rss.xml",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "News",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news",
+        "religion"
+      ]
+    },
+    {
+      "publication_name": "The Wright Brothers News",
+      "publication_website_uri": "https://thewrightbrothers.blog/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://thewrightbrothers.blog/feed",
+          "is_valid": true,
+          "validation_status": "valid",
+          "category": "General News",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "general_news"
+      ]
+    },
     {
       "publication_name": "PrivNews",
       "publication_website_uri": "https://www.privnews.com/en/",
