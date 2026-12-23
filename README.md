@@ -2643,6 +2643,7 @@
 
 ## Czech Republic
 
+- ✅ [CryptoCzechia](https://cryptoczechia.com) Business - [Feed](https://cryptoczechia.com/cs/feed.xml) - Czech
 - ✅ [Novinky.cz](http://novinky.cz/) - [Feed](http://www.novinky.cz/rss/) - Czech
 - ✅ [Super.cz](http://super.cz/) - [Feed](http://www.super.cz/rss2/) - Czech
 - ✅ [Sport.cz](http://sport.cz/) - [Feed](http://www.sport.cz/rss2/) - Czech

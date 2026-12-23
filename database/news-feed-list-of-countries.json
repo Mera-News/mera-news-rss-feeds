@@ -32796,6 +32796,22 @@
   ],
   "CZE": [
     {
+      "publication_name": "CryptoCzechia",
+      "publication_website_uri": "https://cryptoczechia.com",
+      "category": "Business",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://cryptoczechia.com/cs/feed.xml",
+          "gated": false,
+          "category": "Business"
+        }
+      ],
+      "publication_type": "digital_native",
+      "categories": [
+        "business"
+      ]
+    },
+    {
       "publication_name": "Novinky.cz",
       "publication_website_uri": "http://novinky.cz/",
       "publication_rss_feed_uris": [
