@@ -59760,16 +59760,6 @@
       "category": "News",
       "publication_rss_feed_uris": [
         {
-          "uri": "https://jobs.teluguvaaditv.com/feeds/posts/default?alt=rss",
-          "gated": false,
-          "category": "Jobs"
-        },
-        {
-          "uri": "https://ai.teluguvaaditv.com/feeds/posts/default?alt=rss",
-          "gated": false,
-          "category": "AI"
-        },
-        {
           "uri": "https://knowledge.teluguvaaditv.com/feeds/posts/default?alt=rss",
           "gated": false,
           "category": "Explainers"

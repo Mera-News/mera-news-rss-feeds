@@ -430,5 +430,31 @@
       "https://issamichuzi.blogspot.com/feeds/posts/default"
     ],
     "excluded_on": "2026-12-22"
+  },
+  {
+    "country_code": "IND",
+    "publication_name": "Vaadi Jobs",
+    "publication_website_uri": "https://jobs.teluguvaaditv.com/",
+    "feed_uris": [
+      "https://jobs.teluguvaaditv.com/feeds/posts/default?alt=rss"
+    ],
+    "reason": "Job notices, not news stories. The news feed of the same publication, Telugu Vaadi TV, is listed.",
+    "evidence_urls": [
+      "https://jobs.teluguvaaditv.com/feeds/posts/default?alt=rss"
+    ],
+    "excluded_on": "2026-12-25"
+  },
+  {
+    "country_code": "IND",
+    "publication_name": "TVT AI",
+    "publication_website_uri": "https://ai.teluguvaaditv.com/",
+    "feed_uris": [
+      "https://ai.teluguvaaditv.com/feeds/posts/default?alt=rss"
+    ],
+    "reason": "AI prompts and how-to guides, not news stories. The news feed of the same publication, Telugu Vaadi TV, is listed.",
+    "evidence_urls": [
+      "https://ai.teluguvaaditv.com/feeds/posts/default?alt=rss"
+    ],
+    "excluded_on": "2026-12-25"
   }
 ]

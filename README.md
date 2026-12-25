@@ -3895,8 +3895,6 @@
 
 ## India
 
-- ✅ [Telugu Vaadi TV](https://www.teluguvaaditv.com/) Jobs - [Feed](https://jobs.teluguvaaditv.com/feeds/posts/default?alt=rss) - Telugu
-- ✅ [Telugu Vaadi TV](https://www.teluguvaaditv.com/) AI - [Feed](https://ai.teluguvaaditv.com/feeds/posts/default?alt=rss) - Telugu
 - ✅ [Telugu Vaadi TV](https://www.teluguvaaditv.com/) Explainers - [Feed](https://knowledge.teluguvaaditv.com/feeds/posts/default?alt=rss) - English
 - ✅ [Telugu Vaadi TV](https://www.teluguvaaditv.com/) News - [Feed](https://www.teluguvaaditv.com/feeds/posts/default?alt=rss) - Telugu
 - ✅ [Hosa Suddi](https://hosasuddi.in/) News (Kannada) - [Feed](https://hosasuddi.in/feed/) - Kannada
